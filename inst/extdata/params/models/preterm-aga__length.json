@@ -1,0 +1,78 @@
+{
+  "id": "preterm-aga__length",
+  "stratum": {
+    "key": "preterm-aga",
+    "label": "Preterm, AGA",
+    "filters": {
+      "ga": "preterm",
+      "sga": "aga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-224.060983606557, -103.060983606557, 230.939016393443],
+    "boundary_knots": [-414.980983606557, 608.859016393443],
+    "xoffset": 563.060983606557,
+    "coef": [-1391526.66260414, -976321.882904621, -2588632.89433631, -609417.149198208]
+  },
+  "fixed": {
+    "a": 1391523.33383798,
+    "b": -538.554583196552,
+    "c": -6.4664831225804e-05
+  },
+  "random": {
+    "sd": {
+      "a": 4.02697127353914,
+      "b": 25.3655353631807,
+      "c": 1.28904883805502e-06
+    },
+    "corr": [
+      [1, 0.929996083714203, -0.00577990067520448],
+      [0.929996083714203, 1, -0.00749310993810731],
+      [-0.00577990067520448, -0.00749310993810731, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.66097355431497,
+  "fit": {
+    "n_children": 289,
+    "n_obs": 1525,
+    "pma_range_days": [186, 1134],
+    "loglik": -3388.95498462882,
+    "aic": 6805.90996925764,
+    "bic": 6880.52646490422,
+    "spline_only_sd": 3.27291638651847,
+    "varexp_pct": 74.2453522390623,
+    "iterations": 12,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 69.8201602474588,
+      "hi": 78.0216897528714,
+      "se_log_ratio": 0.0808974679638831,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 10,
+      "lo": 26.1625,
+      "hi": 80.169,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

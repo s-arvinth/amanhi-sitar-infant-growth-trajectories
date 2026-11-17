@@ -1,0 +1,79 @@
+{
+  "id": "pakistan-male-aga__weight",
+  "stratum": {
+    "key": "pakistan-male-aga",
+    "label": "Pakistan, Male, AGA",
+    "filters": {
+      "site": "pakistan",
+      "sex": "male",
+      "sga": "aga"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_months",
+    "age_center": 2.90496007322373,
+    "age_scale": 0.43515133506101,
+    "df": 8,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-1.35381922786963, -0.84167596834668, -0.413209069262397, -0.269365418052752, 0.430413502614789, 0.955217111705917, 1.38924039736734],
+    "boundary_knots": [-1.9675231594719, 1.92466584540125],
+    "xoffset": 3.59672923621808e-16,
+    "coef": [-1328365497.32321, -1328388269.37152, -1328384784.09904, -1328380730.06511, -1328379671.82455, -923541238.017793, -2466216703.08801, -595370910.761425]
+  },
+  "fixed": {
+    "a": 1328387799.48126,
+    "b": -1.26532677374337,
+    "c": -0.588312939821967
+  },
+  "random": {
+    "sd": {
+      "a": 1071.70582366987,
+      "b": 0.190309365178542,
+      "c": 0.0982416554412283
+    },
+    "corr": [
+      [1, 0.992514729097952, 0.666035561430986],
+      [0.992514729097952, 1, 0.717458247561765],
+      [0.666035561430986, 0.717458247561765, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 469.624830347441,
+  "fit": {
+    "n_children": 337,
+    "n_obs": 1848,
+    "pma_range_days": [221, 1176],
+    "loglik": -14553.8779050535,
+    "aic": 29143.755810107,
+    "bic": 29243.1492766467,
+    "spline_only_sd": 933.926712668186,
+    "varexp_pct": 74.7142111303439,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 71.1536897861895,
+      "hi": 77.8352546990666,
+      "se_log_ratio": 0.0672140592234854,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 62,
+      "lo": 73.046,
+      "hi": 82.527,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

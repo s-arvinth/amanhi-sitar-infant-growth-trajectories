@@ -1,0 +1,77 @@
+{
+  "id": "upto10__weight",
+  "stratum": {
+    "key": "upto10",
+    "label": "Maternal schooling up to 10 years",
+    "filters": {
+      "medu": "upto10"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_days",
+    "age_center": 6.29730476882486,
+    "age_scale": 0.454276054663481,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": -0.155782147905239,
+    "boundary_knots": [-2.50952685753677, 1.87808898533003],
+    "xoffset": 6.16536735876716e-16,
+    "coef": [336.761068845471, 166.029954241648]
+  },
+  "fixed": {
+    "a": 6420.06433297965,
+    "b": -0.584246776805512,
+    "c": 3.69618913896025
+  },
+  "random": {
+    "sd": {
+      "a": 903.795926639343,
+      "b": 0.0884678547175509,
+      "c": 0.116525007444643
+    },
+    "corr": [
+      [1, 0.959947422314425, 0.960918528530862],
+      [0.959947422314425, 1, 0.991678003037265],
+      [0.960918528530862, 0.991678003037265, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 532.55740484622,
+  "fit": {
+    "n_children": 2809,
+    "n_obs": 15234,
+    "pma_range_days": [186, 1183],
+    "loglik": -121051.156794751,
+    "aic": 242126.313589502,
+    "bic": 242217.889010113,
+    "spline_only_sd": 1052.52251717706,
+    "varexp_pct": 74.3982257442117,
+    "iterations": 27,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 73.2598610113006,
+      "hi": 75.4881287146134,
+      "se_log_ratio": 0.0221959762714164,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 64,
+      "lo": 72.622,
+      "hi": 77.97175,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

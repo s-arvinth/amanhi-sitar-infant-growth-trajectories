@@ -1,0 +1,79 @@
+{
+  "id": "bangladesh-male-term__weight",
+  "stratum": {
+    "key": "bangladesh-male-term",
+    "label": "Bangladesh, Male, Term",
+    "filters": {
+      "site": "bangladesh",
+      "sex": "male",
+      "ga": "term"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_days",
+    "age_center": 6.3184451392698,
+    "age_scale": 0.44267333354266,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.472577724145365, 0.85987659529931],
+    "boundary_knots": [-1.8334326087195, 1.68507344767794],
+    "xoffset": -6.01740980314665e-16,
+    "coef": [5313.36454154207, 13403.7104408358, 5176.4654662154]
+  },
+  "fixed": {
+    "a": 1752.06346061313,
+    "b": -0.0134651876601652,
+    "c": 0.0459506220710675
+  },
+  "random": {
+    "sd": {
+      "a": 993.730923280498,
+      "b": 0.108247263756675,
+      "c": 0.0635732699216552
+    },
+    "corr": [
+      [1, 0.795232111698735, 0.935453813465174],
+      [0.795232111698735, 1, 0.707626426116706],
+      [0.935453813465174, 0.707626426116706, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 391.059964465389,
+  "fit": {
+    "n_children": 405,
+    "n_obs": 2255,
+    "pma_range_days": [260, 1103],
+    "loglik": -17397.6234293948,
+    "aic": 34821.2468587895,
+    "bic": 34895.6186270647,
+    "spline_only_sd": 880.349422331721,
+    "varexp_pct": 80.2677528809219,
+    "iterations": 27,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 77.0392653711267,
+      "hi": 83.0422857690824,
+      "se_log_ratio": 0.0773119183189,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 65,
+      "lo": 75.678,
+      "hi": 83.024,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

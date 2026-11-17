@@ -1,0 +1,79 @@
+{
+  "id": "pakistan-male-preterm__weight",
+  "stratum": {
+    "key": "pakistan-male-preterm",
+    "label": "Pakistan, Male, Preterm",
+    "filters": {
+      "site": "pakistan",
+      "sex": "male",
+      "ga": "preterm"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 561.136771300448,
+    "age_scale": 257.318421446307,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.874934526782125, -0.342520254885207, 0.896217330276417],
+    "boundary_knots": [-1.45895800693299, 2.24291453933072],
+    "xoffset": -1.07949585991615e-16,
+    "coef": [-4313434410.55461, -3058654324.54273, -7977164473.74754, -1904468398.25626]
+  },
+  "fixed": {
+    "a": 4313436592.41361,
+    "b": -1.265637247795,
+    "c": 0.288807643923591
+  },
+  "random": {
+    "sd": {
+      "a": 0.000157931670373876,
+      "b": 4.90973219076823e-13,
+      "c": 0.370259973272911
+    },
+    "corr": [
+      [1, -0.89084770450094, 0.999566292984555],
+      [-0.89084770450094, 1, -0.891234239043265],
+      [0.999566292984555, -0.891234239043265, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 510.742220378262,
+  "fit": {
+    "n_children": 86,
+    "n_obs": 446,
+    "pma_range_days": [221, 1103],
+    "loglik": -3579.79082174106,
+    "aic": 7187.58164348213,
+    "bic": 7244.98610881041,
+    "spline_only_sd": 1035.99526351534,
+    "varexp_pct": 75.6954278296709,
+    "iterations": 7,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 68.8814331624332,
+      "hi": 81.0173703864273,
+      "se_log_ratio": 0.12609191717714,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 200,
+      "success": 37,
+      "lo": 62.728,
+      "hi": 83.399,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "tanzania__weight",
+  "stratum": {
+    "key": "tanzania",
+    "label": "Tanzania",
+    "filters": {
+      "site": "tanzania"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 4,
+    "outcome_scale": "log",
+    "outlier_rule": "all_flagged",
+    "outlier_threshold_sd": 3,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-227.264970913653, -10.2649709136534, 217.735029086347],
+    "boundary_knots": [-433.024970913653, 613.495029086347],
+    "xoffset": 608.264970913653,
+    "coef": [5.92187765520115, 4.33173415316462, 11.1200590145222, 3.43295139053977]
+  },
+  "fixed": {
+    "a": 3.0925978559243,
+    "b": -38.1370274512943,
+    "c": -0.410867910864902
+  },
+  "random": {
+    "sd": {
+      "a": 0.119525705590231,
+      "b": 61.5941322392026,
+      "c": 0.161136694362416
+    },
+    "corr": [
+      [1, 0.463304438352037, -0.387247052972118],
+      [0.463304438352037, 1, -0.978847684180241],
+      [-0.387247052972118, -0.978847684180241, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 0.0675322656565007,
+  "fit": {
+    "n_children": 1618,
+    "n_obs": 8767,
+    "pma_range_days": [214, 1183],
+    "loglik": 8319.17604348965,
+    "aic": -16610.3520869793,
+    "bic": -16511.2495876571,
+    "spline_only_sd": 0.127411896053624,
+    "varexp_pct": 71.9067047691627,
+    "iterations": 4,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 70.3245878626167,
+      "hi": 73.4044725891857,
+      "se_log_ratio": 0.0279530024412939,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 46,
+      "lo": 57.85625,
+      "hi": 83.2875,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

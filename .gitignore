@@ -1,0 +1,17 @@
+# restricted individual-level data and fitted model objects must never be committed
+*.dta
+*.rds
+*.RData
+*.sav
+restricted/
+data-raw/restricted/
+# build and cache
+.Rproj.user/
+.Rhistory
+*.Rcheck/
+*.tar.gz
+cache/
+outputs/
+renv/library/
+renv/staging/
+.DS_Store

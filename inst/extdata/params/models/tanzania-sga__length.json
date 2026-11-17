@@ -1,0 +1,78 @@
+{
+  "id": "tanzania-sga__length",
+  "stratum": {
+    "key": "tanzania-sga",
+    "label": "Tanzania, SGA",
+    "filters": {
+      "site": "tanzania",
+      "sga": "sga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 5,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 1e-05
+  },
+  "spline": {
+    "knots": [-245.873176206509, -136.873176206509, 61.1268237934912, 247.126823793491],
+    "boundary_knots": [-399.473176206509, 615.726823793491],
+    "xoffset": 597.873176206509,
+    "coef": [40.5781851021257, 45.4899577224244, 48.5924842574121, 46.6751974805145, -22.7863980285742]
+  },
+  "fixed": {
+    "a": 29.0917943693694,
+    "b": 186.590139678352,
+    "c": -0.467570797116733
+  },
+  "random": {
+    "sd": {
+      "a": 3.52919458879603,
+      "b": 24.2334374890137,
+      "c": 4.71193537011005e-09
+    },
+    "corr": [
+      [1, 0.991975296460262, 7.41959392844424e-07],
+      [0.991975296460262, 1, 7.33167829014656e-07],
+      [7.41959392844424e-07, 7.33167829014656e-07, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 2.24751361967808,
+  "fit": {
+    "n_children": 176,
+    "n_obs": 891,
+    "pma_range_days": [236, 1176],
+    "loglik": -2142.90123270456,
+    "aic": 4315.80246540912,
+    "bic": 4387.68763182118,
+    "spline_only_sd": 3.26601248007793,
+    "varexp_pct": 52.6446572270773,
+    "iterations": 9,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 43.8546125631681,
+      "hi": 60.0585445836662,
+      "se_log_ratio": 0.0868698375652059,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 20,
+      "lo": 47.767,
+      "hi": 63.7395,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

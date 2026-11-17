@@ -1,0 +1,5 @@
+#!/usr/bin/env Rscript
+# Command line of the amanhisitar package. Link or copy onto your PATH:
+#   ln -s "$(Rscript -e 'cat(system.file("bin/amanhisitar", package = "amanhisitar"))')" /usr/local/bin/amanhisitar
+suppressPackageStartupMessages(library(amanhisitar))
+tryCatch(cli_main(), error = function(e) { message("Error: ", conditionMessage(e)); quit(status = 1) })

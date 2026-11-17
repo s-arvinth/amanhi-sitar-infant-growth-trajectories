@@ -1,0 +1,78 @@
+{
+  "id": "pakistan-sga__length",
+  "stratum": {
+    "key": "pakistan-sga",
+    "label": "Pakistan, SGA",
+    "filters": {
+      "site": "pakistan",
+      "sga": "sga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 580.570410958904,
+    "age_scale": 257.678339709777,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 1e-05
+  },
+  "spline": {
+    "knots": [-0.863752891335704, -0.432983273194656, 0.909776077046808],
+    "boundary_knots": [-1.49601402816038, 2.68687538821031],
+    "xoffset": 2.69373564550148e-16,
+    "coef": [19.0093188431385, 22.0956189417833, 39.5371440312777, 24.8501301492451]
+  },
+  "fixed": {
+    "a": 45.8371010127011,
+    "b": -0.281779709335014,
+    "c": 0.475112128316276
+  },
+  "random": {
+    "sd": {
+      "a": 3.64704562234771,
+      "b": 0.0996801335754533,
+      "c": 4.13634078715121e-10
+    },
+    "corr": [
+      [1, 0.930114177700319, 1.58492554437645e-07],
+      [0.930114177700319, 1, 8.73964689049155e-08],
+      [1.58492554437645e-07, 8.73964689049155e-08, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.2658514890356,
+  "fit": {
+    "n_children": 338,
+    "n_obs": 1825,
+    "pma_range_days": [235, 1233],
+    "loglik": -3642.63341432377,
+    "aic": 7313.26682864755,
+    "bic": 7390.39752237178,
+    "spline_only_sd": 2.75470652395769,
+    "varexp_pct": 78.8838451319856,
+    "iterations": 6,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 75.0608128671027,
+      "hi": 82.1208287971106,
+      "se_log_ratio": 0.0848989621042319,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 9,
+      "lo": 75.328,
+      "hi": 81.256,
+      "quality": "indicative",
+      "environment": "R 4.4.2, nlme 3.1-166 (macOS)"
+    }
+  }
+}

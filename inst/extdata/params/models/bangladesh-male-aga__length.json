@@ -1,0 +1,79 @@
+{
+  "id": "bangladesh-male-aga__length",
+  "stratum": {
+    "key": "bangladesh-male-aga",
+    "label": "Bangladesh, Male, AGA",
+    "filters": {
+      "site": "bangladesh",
+      "sex": "male",
+      "sga": "aga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised_log_days",
+    "age_center": 6.29246038554823,
+    "age_scale": 0.453776060295023,
+    "df": 6,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-1.32686799482703, -0.582185550171532, -0.123613198397505, 0.537154317246391, 1.05326476678083],
+    "boundary_knots": [-2.14382636312995, 1.71489961691218],
+    "xoffset": -7.71005725418901e-16,
+    "coef": [25.2423055792494, 30.3588174140979, 35.7168483167932, 35.9200153088979, 54.278064725574, 40.1798175032702]
+  },
+  "fixed": {
+    "a": 37.1898882208052,
+    "b": -0.114455373942053,
+    "c": 0.0341785390324347
+  },
+  "random": {
+    "sd": {
+      "a": 2.15073272469165,
+      "b": 0.0251415425079549,
+      "c": 0.0620679579100249
+    },
+    "corr": [
+      [1, 0.844814782952496, 0.855810134786812],
+      [0.844814782952496, 1, 0.998501323978625],
+      [0.855810134786812, 0.998501323978625, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.16165431342147,
+  "fit": {
+    "n_children": 201,
+    "n_obs": 1148,
+    "pma_range_days": [217, 1102],
+    "loglik": -2160.20126098926,
+    "aic": 4352.40252197851,
+    "bic": 4433.13494720859,
+    "spline_only_sd": 2.35185281125864,
+    "varexp_pct": 75.603162014073,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 70.9982007116593,
+      "hi": 79.476938730803,
+      "se_log_ratio": 0.08821649965637,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 42,
+      "lo": 69.84525,
+      "hi": 81.632,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

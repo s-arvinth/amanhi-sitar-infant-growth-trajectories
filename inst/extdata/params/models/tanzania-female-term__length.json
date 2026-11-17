@@ -1,0 +1,79 @@
+{
+  "id": "tanzania-female-term__length",
+  "stratum": {
+    "key": "tanzania-female-term",
+    "label": "Tanzania, Female, Term",
+    "filters": {
+      "site": "tanzania",
+      "sex": "female",
+      "ga": "term"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "months",
+    "age_center": 0,
+    "age_scale": 30.4375,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": -3.38907919944404,
+    "boundary_knots": [-12.5159785834276, 20.1279639217059],
+    "xoffset": 19.8818923411278,
+    "coef": [35.0300191132189, 18.2600969065805]
+  },
+  "fixed": {
+    "a": 44.9131896272661,
+    "b": -6.82879372544675,
+    "c": 0.927451317581542
+  },
+  "random": {
+    "sd": {
+      "a": 3.81715002119307,
+      "b": 1.00593064470457,
+      "c": 2.17907552388918e-05
+    },
+    "corr": [
+      [1, 0.99998938724898, 0.010316647743292],
+      [0.99998938724898, 1, 0.0103065334567126],
+      [0.010316647743292, 0.0103065334567126, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 2.19761569968362,
+  "fit": {
+    "n_children": 763,
+    "n_obs": 4178,
+    "pma_range_days": [261, 1181],
+    "loglik": -9959.42866659431,
+    "aic": 19942.8573331886,
+    "bic": 20018.908388494,
+    "spline_only_sd": 3.4947206150618,
+    "varexp_pct": 60.4561842149973,
+    "iterations": 13,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 57.3217149552613,
+      "hi": 63.3604451256882,
+      "se_log_ratio": 0.0389188400035257,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 24,
+      "lo": -68.42825,
+      "hi": 66.06825,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

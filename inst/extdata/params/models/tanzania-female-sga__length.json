@@ -1,0 +1,79 @@
+{
+  "id": "tanzania-female-sga__length",
+  "stratum": {
+    "key": "tanzania-female-sga",
+    "label": "Tanzania, Female, SGA",
+    "filters": {
+      "site": "tanzania",
+      "sex": "female",
+      "sga": "sga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "all_flagged",
+    "outlier_threshold_sd": 2,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-231.917607223476, 20.5823927765236, 216.582392776524],
+    "boundary_knots": [-393.097607223476, 597.262392776524],
+    "xoffset": 611.417607223476,
+    "coef": [50.8063046014251, 51.9383212527177, 85.4376325876506, 8.53806888533342]
+  },
+  "fixed": {
+    "a": 19.1260889989884,
+    "b": 106.479269212148,
+    "c": -0.486413786510303
+  },
+  "random": {
+    "sd": {
+      "a": 3.53021087121625,
+      "b": 26.3997206639399,
+      "c": 3.15916042565005e-05
+    },
+    "corr": [
+      [1, 0.972642149654043, 0.00515426144837406],
+      [0.972642149654043, 1, 0.00431052331290463],
+      [0.00515426144837406, 0.00431052331290463, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.91526346682028,
+  "fit": {
+    "n_children": 86,
+    "n_obs": 443,
+    "pma_range_days": [255, 1172],
+    "loglik": -1016.05668435436,
+    "aic": 2060.11336870872,
+    "bic": 2117.42334548936,
+    "spline_only_sd": 3.16230137640901,
+    "varexp_pct": 63.3182087360379,
+    "iterations": 4,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 50.6463686922111,
+      "hi": 72.7364780528209,
+      "se_log_ratio": 0.151393298373699,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 16,
+      "lo": 47.9875,
+      "hi": 75.23125,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

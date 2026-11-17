@@ -1,0 +1,78 @@
+{
+  "id": "tanzania-preterm__length",
+  "stratum": {
+    "key": "tanzania-preterm",
+    "label": "Tanzania, Preterm",
+    "filters": {
+      "site": "tanzania",
+      "ga": "preterm"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised_log_days",
+    "age_center": 6.23463667475948,
+    "age_scale": 0.488866134229276,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.774955387499028, -0.145896968111082, 0.905046914704355],
+    "boundary_knots": [-2.20031447284269, 1.78347888436376],
+    "xoffset": 6.28630687817086e-16,
+    "coef": [22.9282538976802, 23.6362178095149, 37.6555956038564, 28.1264255367321]
+  },
+  "fixed": {
+    "a": 38.2555984001974,
+    "b": -0.629757462459523,
+    "c": 0.384465820539329
+  },
+  "random": {
+    "sd": {
+      "a": 3.02108496159409,
+      "b": 0.0610705202955296,
+      "c": 0.097048547847186
+    },
+    "corr": [
+      [1, 0.914176667252317, 0.399800690671436],
+      [0.914176667252317, 1, -0.00186743696312391],
+      [0.399800690671436, -0.00186743696312391, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 1.95866281844837,
+  "fit": {
+    "n_children": 143,
+    "n_obs": 718,
+    "pma_range_days": [186, 1134],
+    "loglik": -1705.34238079703,
+    "aic": 3438.68476159407,
+    "bic": 3502.75533556074,
+    "spline_only_sd": 3.54396424966846,
+    "varexp_pct": 69.4549603070564,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 61.7193111952945,
+      "hi": 75.6274121763238,
+      "se_log_ratio": 0.115175129941125,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 18,
+      "lo": 57.275,
+      "hi": 77.16675,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

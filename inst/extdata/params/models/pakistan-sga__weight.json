@@ -1,0 +1,78 @@
+{
+  "id": "pakistan-sga__weight",
+  "stratum": {
+    "key": "pakistan-sga",
+    "label": "Pakistan, SGA",
+    "filters": {
+      "site": "pakistan",
+      "sga": "sga"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 1e-05
+  },
+  "spline": {
+    "knots": [-223.740054495915, -109.740054495915, 233.259945504085],
+    "boundary_knots": [-386.660054495915, 691.179945504085],
+    "xoffset": 581.740054495915,
+    "coef": [2431.38901008308, 4791.67758524617, 5207.90479537925, 5493.93389856599]
+  },
+  "fixed": {
+    "a": 1560.00541333637,
+    "b": -248.135580302059,
+    "c": 1.05961015601962
+  },
+  "random": {
+    "sd": {
+      "a": 408.620836679416,
+      "b": 5.49624952996571e-10,
+      "c": 0.205530828359793
+    },
+    "corr": [
+      [1, -0.829141101090504, 0.998634968114064],
+      [-0.829141101090504, 1, -0.830274452195793],
+      [0.998634968114064, -0.830274452195793, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 467.222600233622,
+  "fit": {
+    "n_children": 338,
+    "n_obs": 1835,
+    "pma_range_days": [235, 1233],
+    "loglik": -14308.8291689176,
+    "aic": 28645.6583378352,
+    "bic": 28722.8655344821,
+    "spline_only_sd": 849.06835755544,
+    "varexp_pct": 69.7195467417317,
+    "iterations": 3,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 65.1000261369735,
+      "hi": 73.7276064124062,
+      "se_log_ratio": 0.072440654561864,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 4,
+      "lo": 68.0315,
+      "hi": 70.40025,
+      "quality": "indicative",
+      "environment": "R 4.4.2, nlme 3.1-166 (macOS)"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "bangladesh-male__weight",
+  "stratum": {
+    "key": "bangladesh-male",
+    "label": "Bangladesh, Male",
+    "filters": {
+      "site": "bangladesh",
+      "sex": "male"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 3,
+    "outcome_scale": "log",
+    "outlier_rule": "excluding_mildest",
+    "outlier_threshold_sd": 4,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-163.314247311828, 194.019086021505],
+    "boundary_knots": [-418.767580645161, 529.472419354839],
+    "xoffset": 608.647580645161,
+    "coef": [8.62224977907544, 20.1849925690473, 5.73291524335062]
+  },
+  "fixed": {
+    "a": -2.54554377908048,
+    "b": -333.07042377022,
+    "c": 0.376675722297562
+  },
+  "random": {
+    "sd": {
+      "a": 0.108659003776225,
+      "b": 13.3755010557355,
+      "c": 1.52731823037921e-06
+    },
+    "corr": [
+      [1, 0.39648646509795, -0.00213891918406551],
+      [0.39648646509795, 1, 0.000145250165555878],
+      [-0.00213891918406551, 0.000145250165555878, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 0.0531474950299197,
+  "fit": {
+    "n_children": 442,
+    "n_obs": 2480,
+    "pma_range_days": [225, 1103],
+    "loglik": 2692.02236202864,
+    "aic": -5358.04472405728,
+    "bic": -5282.43654414821,
+    "spline_only_sd": 0.135106023487743,
+    "varexp_pct": 84.525515995579,
+    "iterations": 30,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 82.5478678118192,
+      "hi": 86.2790601961375,
+      "se_log_ratio": 0.0613619160313444,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 23,
+      "lo": -15.041,
+      "hi": 86.0655,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "tanzania-male__length",
+  "stratum": {
+    "key": "tanzania-male",
+    "label": "Tanzania, Male",
+    "filters": {
+      "site": "tanzania",
+      "sex": "male"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 596.981601996379,
+    "age_scale": 259.48102716522,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 1e-05
+  },
+  "spline": {
+    "knots": [-0.741461383100733, 0.468646359381981],
+    "boundary_knots": [-1.66638449837415, 2.39171566988795],
+    "xoffset": 0.017009179214993,
+    "coef": [-262.212984416058, -785.214862232669, -163.34443840646]
+  },
+  "fixed": {
+    "a": 470.118380780035,
+    "b": -1.50125022836424,
+    "c": 0.478662448016118
+  },
+  "random": {
+    "sd": {
+      "a": 1.49464157805585e-07,
+      "b": 7.78996434076582e-08,
+      "c": 0.146886268244504
+    },
+    "corr": [
+      [1, -0.997825848999249, 0.999245353486458],
+      [-0.997825848999249, 1, -0.998579424813095],
+      [0.999245353486458, -0.998579424813095, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 2.18461615528637,
+  "fit": {
+    "n_children": 888,
+    "n_obs": 4712,
+    "pma_range_days": [208, 1183],
+    "loglik": -11154.6623485361,
+    "aic": 22335.3246970723,
+    "bic": 22419.2769775016,
+    "spline_only_sd": 3.09999394061165,
+    "varexp_pct": 50.3374984054968,
+    "iterations": 7,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 46.9150250849601,
+      "hi": 53.5393193917613,
+      "se_log_ratio": 0.0340019268748175,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 7,
+      "lo": 48.587,
+      "hi": 54.689,
+      "quality": "indicative",
+      "environment": "R 4.4.2, nlme 3.1-166 (macOS)"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "tanzania-female-sga__weight",
+  "stratum": {
+    "key": "tanzania-female-sga",
+    "label": "Tanzania, Female, SGA",
+    "filters": {
+      "site": "tanzania",
+      "sex": "female",
+      "sga": "sga"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 602.865853658537,
+    "age_scale": 265.352515586701,
+    "df": 5,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 200,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.918272258017925, -0.530863079805664, 0.222851274692898, 0.929081624858051],
+    "boundary_knots": [-1.45310796397011, 2.28320483415017],
+    "xoffset": -3.00405537307716e-17,
+    "coef": [8059.72177640443, 8750.72666217049, 9289.47856244734, 16422.6540303891, 7795.84114444273]
+  },
+  "fixed": {
+    "a": -335.204960360564,
+    "b": 0.369636397352958,
+    "c": -0.275750407509899
+  },
+  "random": {
+    "sd": {
+      "a": 1280.17706239263,
+      "b": 0.138136941333633,
+      "c": 5.28702433710348e-05
+    },
+    "corr": [
+      [1, 0.99999343138523, -0.106018161849029],
+      [0.99999343138523, 1, -0.106588074558089],
+      [-0.106018161849029, -0.106588074558089, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 626.800862419459,
+  "fit": {
+    "n_children": 93,
+    "n_obs": 492,
+    "pma_range_days": [254, 1172],
+    "loglik": -3974.14082425321,
+    "aic": 7978.28164850642,
+    "bic": 8041.2588292538,
+    "spline_only_sd": 1065.35934344122,
+    "varexp_pct": 65.3847930429712,
+    "iterations": 200,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 54.4303706830522,
+      "hi": 73.705896435012,
+      "se_log_ratio": 0.140279784663108,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 20,
+      "lo": 57.62675,
+      "hi": 78.06275,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

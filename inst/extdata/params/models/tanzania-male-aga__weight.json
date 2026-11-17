@@ -1,0 +1,79 @@
+{
+  "id": "tanzania-male-aga__weight",
+  "stratum": {
+    "key": "tanzania-male-aga",
+    "label": "Tanzania, Male, AGA",
+    "filters": {
+      "site": "tanzania",
+      "sex": "male",
+      "sga": "aga"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 599.127887186968,
+    "age_scale": 263.16780661501,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.844054179894125, -0.388071354549729, 0.850681987635881],
+    "boundary_knots": [-1.63442441049108, 2.366824881906],
+    "xoffset": 6.19864716023343e-17,
+    "coef": [8608601.55196577, 5982852.10251928, 16020792.4787888, 3837604.58683685]
+  },
+  "fixed": {
+    "a": -8602791.03579592,
+    "b": -1.35337985619918,
+    "c": -0.519202298287141
+  },
+  "random": {
+    "sd": {
+      "a": 1043.23476215151,
+      "b": 0.102277518941044,
+      "c": 0.000112328449921979
+    },
+    "corr": [
+      [1, 0.998243589289748, -0.00371222057365531],
+      [0.998243589289748, 1, -0.00418320440084433],
+      [-0.00371222057365531, -0.00418320440084433, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 562.822216335776,
+  "fit": {
+    "n_children": 761,
+    "n_obs": 4113,
+    "pma_range_days": [208, 1183],
+    "loglik": -32729.8845514978,
+    "aic": 65487.7691029956,
+    "bic": 65576.2758145508,
+    "spline_only_sd": 913.216307300122,
+    "varexp_pct": 62.0164853499806,
+    "iterations": 11,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 58.6091955741271,
+      "hi": 65.1432871339318,
+      "se_log_ratio": 0.0438298470639403,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 200,
+      "success": 58,
+      "lo": 42.707,
+      "hi": 67.19575,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

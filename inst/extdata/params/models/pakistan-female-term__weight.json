@@ -1,0 +1,79 @@
+{
+  "id": "pakistan-female-term__weight",
+  "stratum": {
+    "key": "pakistan-female-term",
+    "label": "Pakistan, Female, Term",
+    "filters": {
+      "site": "pakistan",
+      "sex": "female",
+      "ga": "term"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 8,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-306.559939872228, -228.559939872228, -143.559939872228, -100.559939872228, 53.4400601277715, 227.440060127772, 405.440060127772],
+    "boundary_knots": [-367.919939872228, 667.800060127771],
+    "xoffset": 588.559939872228,
+    "coef": [10357028072.7984, 10357027707.0995, 10357031532.816, 10357032808.4568, 10357033839.6167, 7090335341.64028, 19106750918.5022, 4874021241.55416]
+  },
+  "fixed": {
+    "a": -10357025965.3126,
+    "b": -150.95611578275,
+    "c": -0.172076419448651
+  },
+  "random": {
+    "sd": {
+      "a": 676.772054955596,
+      "b": 7.29867202707478e-05,
+      "c": 0.135773951741893
+    },
+    "corr": [
+      [1, -0.93515622939733, 0.978127775450273],
+      [-0.93515622939733, 1, -0.956068627609088],
+      [0.978127775450273, -0.956068627609088, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 486.338845543352,
+  "fit": {
+    "n_children": 491,
+    "n_obs": 2661,
+    "pma_range_days": [259, 1218],
+    "loglik": -21091.7355871268,
+    "aic": 42219.4711742535,
+    "bic": 42325.4274051311,
+    "spline_only_sd": 898.564667977493,
+    "varexp_pct": 70.7059618204539,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 66.6859378303665,
+      "hi": 74.2408875718878,
+      "se_log_ratio": 0.0656099872480702,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 5,
+      "lo": 68.571,
+      "hi": 77.351,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

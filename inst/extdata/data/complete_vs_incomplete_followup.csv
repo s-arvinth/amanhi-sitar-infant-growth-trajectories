@@ -1,0 +1,9 @@
+"characteristic","complete","incomplete","p"
+"Site","Bangladesh 26.2% | Pakistan 28.2% | Tanzania 45.7%","Bangladesh 20.8% | Pakistan 34.5% | Tanzania 44.8%",9.87e-05
+"Sex","Female 50.7% | Male 49.3%","Female 47.2% | Male 52.8%",0.0624
+"SGA","FALSE 73.6% | TRUE 26.4%","FALSE 72.3% | TRUE 27.7%",0.51
+"Preterm","FALSE 90.1% | TRUE 9.9%","FALSE 85.4% | TRUE 14.6%",6.94e-05
+"Birth-weight category","LBW 16.9% | Macrosomia 3.2% | NBW 79.9%","LBW 19.9% | Macrosomia 3.1% | NBW 76.9%",0.158
+"Maternal education","None 21.2% | Over 10 y 3.8% | Up to 10 y 75.1%","None 24.0% | Over 10 y 4.0% | Up to 10 y 72.0%",0.166
+"Birth weight, mean g","2971","2939",0.18
+"Gestational age, mean wk","39.12","38.87",0.000598

@@ -1,0 +1,79 @@
+{
+  "id": "male-term-aga__weight",
+  "stratum": {
+    "key": "male-term-aga",
+    "label": "Male, Term, AGA",
+    "filters": {
+      "sex": "male",
+      "ga": "term",
+      "sga": "aga"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_days",
+    "age_center": 6.29391886271327,
+    "age_scale": 0.455140187577474,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.823976916730279, -0.17865433372199, 0.920677517391205],
+    "boundary_knots": [-1.74424526935396, 1.85299796222511],
+    "xoffset": -2.01781871541835e-16,
+    "coef": [-1372123.4518297, -998469.719482697, -2569555.51332463, -517764.96437254]
+  },
+  "fixed": {
+    "a": 1384636.30938819,
+    "b": -1.52664506070638,
+    "c": -1.50541435567729
+  },
+  "random": {
+    "sd": {
+      "a": 1939.42792782287,
+      "b": 0.410056213732693,
+      "c": 0.160817707083866
+    },
+    "corr": [
+      [1, 0.999757280731534, -0.826721654335173],
+      [0.999757280731534, 1, -0.824354437952233],
+      [-0.826721654335173, -0.824354437952233, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 504.588018941285,
+  "fit": {
+    "n_children": 1150,
+    "n_obs": 6342,
+    "pma_range_days": [259, 1183],
+    "loglik": -49977.4382377359,
+    "aic": 99982.8764754718,
+    "bic": 100077.445767843,
+    "spline_only_sd": 939.644190803138,
+    "varexp_pct": 71.1632041853508,
+    "iterations": 15,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 68.8501728989002,
+      "hi": 73.3044812686485,
+      "se_log_ratio": 0.0393655564155093,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 200,
+      "success": 23,
+      "lo": 35.4975,
+      "hi": 79.7595,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+^data-raw$
+^docs$
+^examples$
+^paper$
+^renv$
+^renv\.lock$
+^README\.md$
+^CITATION\.cff$
+^KNOWN_ISSUES\.md$
+^Makefile$
+^\.git
+^outputs$

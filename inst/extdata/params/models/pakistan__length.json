@@ -1,0 +1,74 @@
+{
+  "id": "pakistan__length",
+  "stratum": {
+    "key": "pakistan",
+    "label": "Pakistan",
+    "filters": {
+      "site": "pakistan"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 578.653750444365,
+    "age_scale": 257.236444456454,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 1e-05
+  },
+  "spline": {
+    "knots": [-0.865560674790221, -0.44182600441597, 0.9071274875094],
+    "boundary_knots": [-1.54773461935237, 2.70111900754894],
+    "xoffset": 5.75674121478227e-16,
+    "coef": [34.6058647427381, 34.848961476584, 68.4226516231497, 39.3884299598608]
+  },
+  "fixed": {
+    "a": 34.2438180424274,
+    "b": 0,
+    "c": 0
+  },
+  "random": {
+    "sd": {
+      "a": 2.19520505302586,
+      "b": 0.0745273423612509,
+      "c": 0.0997895652880795
+    },
+    "corr": [
+      [1, -0.807890378094524, 0.776084851750454],
+      [-0.807890378094524, 1, -0.997879472993442],
+      [0.776084851750454, -0.997879472993442, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.29180969964615,
+  "fit": {
+    "n_children": 1035,
+    "n_obs": 5626,
+    "pma_range_days": [221, 1233],
+    "loglik": -11371.6721784629,
+    "aic": 22767.3443569257,
+    "bic": 22846.9662047943,
+    "spline_only_sd": 2.88319728791842,
+    "varexp_pct": 79.9253324989716,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 77.9327691758814,
+      "hi": 81.7379770715775,
+      "se_log_ratio": 0.0482831852744868,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 0,
+      "success": 0,
+      "quality": "not reproducible"
+    }
+  }
+}

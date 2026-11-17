@@ -1,0 +1,79 @@
+{
+  "id": "tanzania-female-preterm__weight",
+  "stratum": {
+    "key": "tanzania-female-preterm",
+    "label": "Tanzania, Female, Preterm",
+    "filters": {
+      "site": "tanzania",
+      "sex": "female",
+      "ga": "preterm"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_weeks",
+    "age_center": 4.30613455599131,
+    "age_scale": 0.483079942851903,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.774838468882027, -0.153391984271931, 0.89672866516489],
+    "boundary_knots": [-2.19434865955256, 1.75668546816894],
+    "xoffset": 8.49270079514764e-16,
+    "coef": [-8934769.34178461, -6532035.71234398, -16654683.7369503, -3572737.59224884]
+  },
+  "fixed": {
+    "a": 8943013.13458808,
+    "b": -1.60730817924956,
+    "c": -1.71060980046466
+  },
+  "random": {
+    "sd": {
+      "a": 2150.85646504289,
+      "b": 0.753250903636536,
+      "c": 0.222271401677659
+    },
+    "corr": [
+      [1, 0.884753509280588, -0.720028510338536],
+      [0.884753509280588, 1, -0.317962202675883],
+      [-0.720028510338536, -0.317962202675883, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 620.094165624052,
+  "fit": {
+    "n_children": 68,
+    "n_obs": 351,
+    "pma_range_days": [186, 1123],
+    "loglik": -2827.12129558271,
+    "aic": 5682.24259116543,
+    "bic": 5736.29359829395,
+    "spline_only_sd": 1056.73845844235,
+    "varexp_pct": 65.5665717564378,
+    "iterations": 9,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 55.2215657281739,
+      "hi": 73.5216069993196,
+      "se_log_ratio": 0.134030000948628,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 24,
+      "lo": 57.29325,
+      "hi": 78.48175,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "pakistan-female-preterm__weight",
+  "stratum": {
+    "key": "pakistan-female-preterm",
+    "label": "Pakistan, Female, Preterm",
+    "filters": {
+      "site": "pakistan",
+      "sex": "female",
+      "ga": "preterm"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_weeks",
+    "age_center": 4.2786633970611,
+    "age_scale": 0.470554513540837,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": -0.278402974153836,
+    "boundary_knots": [-1.79902901431735, 1.64641367390176],
+    "xoffset": -2.67731752903342e-16,
+    "coef": [127362.478577536, 46043.6799611309]
+  },
+  "fixed": {
+    "a": -68064.6425507523,
+    "b": -2.26537233121839,
+    "c": -1.22462815048996
+  },
+  "random": {
+    "sd": {
+      "a": 1575.23754340836,
+      "b": 0.3063626858297,
+      "c": 8.65704257827343e-05
+    },
+    "corr": [
+      [1, 0.998973273626884, -0.00589766096723443],
+      [0.998973273626884, 1, -0.00627799222528986],
+      [-0.00589766096723443, -0.00627799222528986, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 502.064480408184,
+  "fit": {
+    "n_children": 81,
+    "n_obs": 412,
+    "pma_range_days": [223, 1025],
+    "loglik": -3256.07315394507,
+    "aic": 6536.14630789014,
+    "bic": 6584.39858808234,
+    "spline_only_sd": 971.512967462896,
+    "varexp_pct": 73.2932038700574,
+    "iterations": 5,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 63.7738707530859,
+      "hi": 80.3110910728317,
+      "se_log_ratio": 0.155542138336425,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 59,
+      "lo": 47.9375,
+      "hi": 84.224,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

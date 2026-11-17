@@ -1,0 +1,77 @@
+{
+  "id": "sga__length",
+  "stratum": {
+    "key": "sga",
+    "label": "SGA",
+    "filters": {
+      "sga": "sga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 200,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-191.437710437711, 90.2289562289559],
+    "boundary_knots": [-397.024377104377, 680.815622895623],
+    "xoffset": 592.104377104377,
+    "coef": [43.3626120293181, 120.498230631843, 56.1581380846945]
+  },
+  "fixed": {
+    "a": 11.1797501387925,
+    "b": -7.01197264170136,
+    "c": -0.292792007043977
+  },
+  "random": {
+    "sd": {
+      "a": 2.8124261993039,
+      "b": 27.6270529650715,
+      "c": 0.0809277170835063
+    },
+    "corr": [
+      [1, 0.435025102717919, 0.140362486044131],
+      [0.435025102717919, 1, -0.794550864407059],
+      [0.140362486044131, -0.794550864407059, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 1.47127551826781,
+  "fit": {
+    "n_children": 934,
+    "n_obs": 5049,
+    "pma_range_days": [235, 1233],
+    "loglik": -10566.9878639765,
+    "aic": 21159.9757279531,
+    "bic": 21244.8260192302,
+    "spline_only_sd": 2.75195412624815,
+    "varexp_pct": 71.4171429940518,
+    "iterations": 200,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 68.6204983682705,
+      "hi": 73.9645414318375,
+      "se_log_ratio": 0.0476263942540329,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 34,
+      "lo": 14.4925,
+      "hi": 73.93,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

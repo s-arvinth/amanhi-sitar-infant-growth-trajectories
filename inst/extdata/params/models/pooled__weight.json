@@ -1,0 +1,75 @@
+{
+  "id": "pooled__weight",
+  "stratum": {
+    "key": "pooled",
+    "label": "Pooled cohort",
+    "filters": []
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "weeks",
+    "age_center": 0,
+    "age_scale": 7,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 1e-05
+  },
+  "spline": {
+    "knots": [-26.2771641102369, 17.0085501754774],
+    "boundary_knots": [-64.6885926816655, 96.8485501754773],
+    "xoffset": 85.2771641102369,
+    "coef": [-14085.4931881545, -54340.2969104598, -6360.86917957609]
+  },
+  "fixed": {
+    "a": 32348.179716356,
+    "b": -51.2297378924175,
+    "c": 0.563468010338227
+  },
+  "random": {
+    "sd": {
+      "a": 1.27620770864547e-11,
+      "b": 6.26387299770315e-06,
+      "c": 0.312348481311933
+    },
+    "corr": [
+      [1, -0.414487280578836, 0.997942698352807],
+      [-0.414487280578836, 1, -0.415342265726345],
+      [0.997942698352807, -0.415342265726345, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 583.82044457655,
+  "fit": {
+    "n_children": 3784,
+    "n_obs": 20434,
+    "pma_range_days": [186, 1233],
+    "loglik": -163915.325615075,
+    "aic": 327856.651230149,
+    "bic": 327959.675651118,
+    "spline_only_sd": 1052.54971653102,
+    "varexp_pct": 69.2338352467806,
+    "iterations": 4,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 68.0833803189747,
+      "hi": 70.3428212924135,
+      "se_log_ratio": 0.0187302694364551,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 7,
+      "lo": 68.5265,
+      "hi": 74.4545,
+      "quality": "indicative",
+      "environment": "R 4.4.2, nlme 3.1-166 (macOS)"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and this repository."
+title: "amanhisitar: SITAR growth-curve models of infant length and weight in the AMANHI-ACT cohorts"
+type: software
+authors:
+  - family-names: Shanmugam
+    given-names: Arvinth
+repository-code: "https://github.com/s-arvinth/amanhi-sitar-infant-growth-trajectories"
+version: 0.1.0
+preferred-citation:
+  type: article
+  title: "Understanding Child Growth Patterns in first Two Years of Life: A SITAR analysis of AMANHI-ACT Cohorts"
+  authors:
+    - family-names: Sazawal
+      given-names: Sunil
+    - family-names: Bhatt
+      given-names: Nirav
+    - family-names: Khanam
+      given-names: Rasheda
+    - family-names: Iqbal
+      given-names: Naveed
+    - family-names: Shanmugam
+      given-names: Arvinth
+    - name: "and the AMANHI-ACT study group (full author list to be completed)"
+  journal: "Journal of Global Health"
+  notes: "Under revision; volume, year and DOI to be added."

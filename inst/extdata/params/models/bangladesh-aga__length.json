@@ -1,0 +1,78 @@
+{
+  "id": "bangladesh-aga__length",
+  "stratum": {
+    "key": "bangladesh-aga",
+    "label": "Bangladesh, AGA",
+    "filters": {
+      "site": "bangladesh",
+      "sga": "aga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 600.616228070176,
+    "age_scale": 256.648436598751,
+    "df": 4,
+    "outcome_scale": "log",
+    "outlier_rule": "excluding_mildest",
+    "outlier_threshold_sd": 3,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.890775845354546, -0.0257793429714882, 0.874284585183856],
+    "boundary_knots": [-1.62049001186941, 2.09104633186936],
+    "xoffset": -1.9019949479915e-16,
+    "coef": [1.28825124389158, 1.04496219485944, 2.40218154195155, 0.890578403346855]
+  },
+  "fixed": {
+    "a": 2.94063785961083,
+    "b": -0.312232062628223,
+    "c": -0.128116675509333
+  },
+  "random": {
+    "sd": {
+      "a": 0.0345670947138033,
+      "b": 0.132921785940272,
+      "c": 0.109459585749916
+    },
+    "corr": [
+      [1, 0.357513939387911, -0.253681971870527],
+      [0.357513939387911, 1, -0.978757380339822],
+      [-0.253681971870527, -0.978757380339822, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 0.0171745257152007,
+  "fit": {
+    "n_children": 400,
+    "n_obs": 2280,
+    "pma_range_days": [220, 1102],
+    "loglik": 5289.39681192301,
+    "aic": -10550.793623846,
+    "bic": -10470.5465937388,
+    "spline_only_sd": 0.0353401382499435,
+    "varexp_pct": 76.3825493286363,
+    "iterations": 4,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 73.7474422350692,
+      "hi": 78.7531568844157,
+      "se_log_ratio": 0.0539681372160812,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 200,
+      "success": 48,
+      "lo": 63.224,
+      "hi": 81.80175,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

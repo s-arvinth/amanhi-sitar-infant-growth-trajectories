@@ -1,0 +1,79 @@
+{
+  "id": "pakistan-male-preterm__length",
+  "stratum": {
+    "key": "pakistan-male-preterm",
+    "label": "Pakistan, Male, Preterm",
+    "filters": {
+      "site": "pakistan",
+      "sex": "male",
+      "ga": "preterm"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised_log_weeks",
+    "age_center": 4.29174984690466,
+    "age_scale": 0.471161846728299,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.670855627447325, 0.44158886138671],
+    "boundary_knots": [-1.84994850426044, 1.77808557882573],
+    "xoffset": -4.04054738012774e-16,
+    "coef": [7.74039750394963, 15.7058585960018, 9.57679065771701]
+  },
+  "fixed": {
+    "a": 53.6693443213225,
+    "b": -0.484727624407999,
+    "c": 1.32765576074708
+  },
+  "random": {
+    "sd": {
+      "a": 2.19235002011668,
+      "b": 1.0703868929527e-07,
+      "c": 0.100565536413538
+    },
+    "corr": [
+      [1, -0.507300801775973, 0.771925263723764],
+      [-0.507300801775973, 1, -0.657042241872933],
+      [0.771925263723764, -0.657042241872933, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.2709534310336,
+  "fit": {
+    "n_children": 84,
+    "n_obs": 442,
+    "pma_range_days": [221, 1103],
+    "loglik": -894.549636072264,
+    "aic": 1815.09927214453,
+    "bic": 1868.28630061154,
+    "spline_only_sd": 3.07257455529588,
+    "varexp_pct": 82.8898263861932,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 76.9669839681817,
+      "hi": 87.2896349878718,
+      "se_log_ratio": 0.151660934430864,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 27,
+      "lo": 79.1635,
+      "hi": 89.321,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

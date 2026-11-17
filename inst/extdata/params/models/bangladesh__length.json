@@ -1,0 +1,77 @@
+{
+  "id": "bangladesh__length",
+  "stratum": {
+    "key": "bangladesh",
+    "label": "Bangladesh",
+    "filters": {
+      "site": "bangladesh"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 603.475718725727,
+    "age_scale": 256.162696307958,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 1e-05
+  },
+  "spline": {
+    "knots": [-0.891916434432926, 0.0410843632814872, 0.872587166265463],
+    "boundary_knots": [-1.65237064110559, 2.22641426520839],
+    "xoffset": -3.20931229446267e-14,
+    "coef": [88.6189671491862, 78.9924385165577, 171.845672150901, 49.2983483384778]
+  },
+  "fixed": {
+    "a": -17.7848991064906,
+    "b": 0.462288438406482,
+    "c": -0.619655521946958
+  },
+  "random": {
+    "sd": {
+      "a": 2.14391659129234,
+      "b": 0.0710007583361845,
+      "c": 0.0645962212905314
+    },
+    "corr": [
+      [1, -0.738919394287517, 0.742813544855066],
+      [-0.738919394287517, 1, -0.998039501081331],
+      [0.742813544855066, -0.998039501081331, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.24809510638867,
+  "fit": {
+    "n_children": 938,
+    "n_obs": 5148,
+    "pma_range_days": [217, 1137],
+    "loglik": -10068.8545495005,
+    "aic": 20165.7090990011,
+    "bic": 20257.3581889631,
+    "spline_only_sd": 2.6052137891249,
+    "varexp_pct": 77.0486294664701,
+    "iterations": 45,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 75.0354382676235,
+      "hi": 78.8994729803638,
+      "se_log_ratio": 0.042897773242884,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 3,
+      "lo": 73.394,
+      "hi": 77.3745,
+      "quality": "indicative",
+      "environment": "R 4.4.2, nlme 3.1-166 (macOS)"
+    }
+  }
+}

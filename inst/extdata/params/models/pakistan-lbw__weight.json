@@ -1,0 +1,78 @@
+{
+  "id": "pakistan-lbw__weight",
+  "stratum": {
+    "key": "pakistan-lbw",
+    "label": "Pakistan, Low birth weight",
+    "filters": {
+      "site": "pakistan",
+      "bw": "lbw"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": -107.56071964018,
+    "boundary_knots": [-385.64071964018, 669.51928035982],
+    "xoffset": 567.56071964018,
+    "coef": [62952.3258564129, 26527.1150633977]
+  },
+  "fixed": {
+    "a": -32023.1135952291,
+    "b": -477.137524768531,
+    "c": -0.042394786096952
+  },
+  "random": {
+    "sd": {
+      "a": 1285.98135302448,
+      "b": 34.2694257875077,
+      "c": 0.0642759378366695
+    },
+    "corr": [
+      [1, 0.999983938925901, -0.994720724422352],
+      [0.999983938925901, 1, -0.99463832906429],
+      [-0.994720724422352, -0.99463832906429, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 469.948460092822,
+  "fit": {
+    "n_children": 252,
+    "n_obs": 1334,
+    "pma_range_days": [221, 1198],
+    "loglik": -10404.3082359049,
+    "aic": 20832.6164718099,
+    "bic": 20894.9677185276,
+    "spline_only_sd": 930.333905338836,
+    "varexp_pct": 74.4834024383428,
+    "iterations": 13,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 71.0766809069919,
+      "hi": 77.4888646413693,
+      "se_log_ratio": 0.0639382824429748,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 26,
+      "lo": 66.31,
+      "hi": 77.1475,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

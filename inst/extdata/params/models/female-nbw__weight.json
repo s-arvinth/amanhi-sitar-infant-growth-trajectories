@@ -1,0 +1,78 @@
+{
+  "id": "female-nbw__weight",
+  "stratum": {
+    "key": "female-nbw",
+    "label": "Female, Normal birth weight",
+    "filters": {
+      "sex": "female",
+      "bw": "nbw"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 596.344773587368,
+    "age_scale": 260.040558928174,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.724289989083552, 0.406302873859824],
+    "boundary_knots": [-1.49678486768241, 2.54012385273745],
+    "xoffset": 4.4969913194056e-17,
+    "coef": [7994.34832453705, 12130.527427674, 8781.04550465947]
+  },
+  "fixed": {
+    "a": -2127.22219115409,
+    "b": -1.19696839180981,
+    "c": 0.649069463253255
+  },
+  "random": {
+    "sd": {
+      "a": 1231.32754363808,
+      "b": 0.141685942713992,
+      "c": 3.76856034993025e-05
+    },
+    "corr": [
+      [1, 0.997946851814885, 0.00521243527194204],
+      [0.997946851814885, 1, 0.00501774400836251],
+      [0.00521243527194204, 0.00501774400836251, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 542.194866368874,
+  "fit": {
+    "n_children": 1381,
+    "n_obs": 7663,
+    "pma_range_days": [246, 1218],
+    "loglik": -60894.5598472275,
+    "aic": 121815.119694455,
+    "bic": 121905.393759258,
+    "spline_only_sd": 986.809778435028,
+    "varexp_pct": 69.8113346002993,
+    "iterations": 12,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 67.5453105591164,
+      "hi": 71.9191422159462,
+      "se_log_ratio": 0.0369277599410882,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 15,
+      "lo": -0.126,
+      "hi": 76.768,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

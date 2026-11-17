@@ -1,0 +1,78 @@
+{
+  "id": "male-nbw__weight",
+  "stratum": {
+    "key": "male-nbw",
+    "label": "Male, Normal birth weight",
+    "filters": {
+      "sex": "male",
+      "bw": "nbw"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_months",
+    "age_center": 2.93296650215401,
+    "age_scale": 0.430749512189732,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.82666188473994, -0.182745102841213, 0.927355640310813],
+    "boundary_knots": [-2.18510764241494, 1.99570493301889],
+    "xoffset": -1.87034856804761e-16,
+    "coef": [-94168.9659431256, -64434.2095651783, -181763.059930151, -12099.0362137123]
+  },
+  "fixed": {
+    "a": 103715.675802852,
+    "b": -0.63960636963145,
+    "c": -0.824629331120211
+  },
+  "random": {
+    "sd": {
+      "a": 1158.72821325238,
+      "b": 0.206038647516573,
+      "c": 0.0885151251506537
+    },
+    "corr": [
+      [1, 0.905078847832743, 0.528519027588626],
+      [0.905078847832743, 1, 0.209201528437156],
+      [0.528519027588626, 0.209201528437156, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 477.517981425834,
+  "fit": {
+    "n_children": 1425,
+    "n_obs": 7804,
+    "pma_range_days": [208, 1233],
+    "loglik": -61731.3106451096,
+    "aic": 123490.621290219,
+    "bic": 123588.094774044,
+    "spline_only_sd": 953.709439672362,
+    "varexp_pct": 74.9304061771491,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 73.1749484645872,
+      "hi": 76.5709850132799,
+      "se_log_ratio": 0.0345308670245585,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 67,
+      "lo": 69.936,
+      "hi": 77.0775,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

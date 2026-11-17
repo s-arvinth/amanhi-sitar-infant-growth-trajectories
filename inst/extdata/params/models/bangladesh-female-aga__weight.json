@@ -1,0 +1,79 @@
+{
+  "id": "bangladesh-female-aga__weight",
+  "stratum": {
+    "key": "bangladesh-female-aga",
+    "label": "Bangladesh, Female, AGA",
+    "filters": {
+      "site": "bangladesh",
+      "sex": "female",
+      "sga": "aga"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 5,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-236.876613579212, -135.276613579212, 53.723386420788, 239.723386420788],
+    "boundary_knots": [-408.196613579212, 480.643386420788],
+    "xoffset": 595.276613579212,
+    "coef": [-1294456011.61242, -1294447712.53051, -890988535.933305, -2412844866.17132, -579502028.468024]
+  },
+  "fixed": {
+    "a": 1294453476.38672,
+    "b": -326.816943808789,
+    "c": -0.181649529503925
+  },
+  "random": {
+    "sd": {
+      "a": 7.45247260735651e-06,
+      "b": 2.85509791826267e-05,
+      "c": 0.292101422983473
+    },
+    "corr": [
+      [1, -0.946001118528387, 0.999526895420711],
+      [-0.946001118528387, 1, -0.946448932342637],
+      [0.999526895420711, -0.946448932342637, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 385.737216079302,
+  "fit": {
+    "n_children": 208,
+    "n_obs": 1193,
+    "pma_range_days": [220, 1043],
+    "loglik": -9101.64173057437,
+    "aic": 18233.2834611487,
+    "bic": 18309.5468574802,
+    "spline_only_sd": 769.981165413025,
+    "varexp_pct": 74.902938227595,
+    "iterations": 4,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 70.1462265721264,
+      "hi": 78.9017454986167,
+      "se_log_ratio": 0.0885512583765461,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 13,
+      "lo": 60.082,
+      "hi": 80.784,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

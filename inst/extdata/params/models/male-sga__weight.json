@@ -1,0 +1,78 @@
+{
+  "id": "male-sga__weight",
+  "stratum": {
+    "key": "male-sga",
+    "label": "Male, SGA",
+    "filters": {
+      "sex": "male",
+      "sga": "sga"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 6,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-299.373812474184, -194.373812474184, -95.3738124741842, 90.9595208591491, 276.292854192483],
+    "boundary_knots": [-395.293812474184, 682.546187525816],
+    "xoffset": 590.373812474184,
+    "coef": [-10360858950.2168, -10360859521.7085, -10360855014.3173, -6761925823.49853, -19200543337.1832, -5120089097.6322]
+  },
+  "fixed": {
+    "a": 10360860733.4814,
+    "b": -288.995606393822,
+    "c": 0.404961518478345
+  },
+  "random": {
+    "sd": {
+      "a": 234.299917924761,
+      "b": 0.000544471207910639,
+      "c": 0.237002389005459
+    },
+    "corr": [
+      [1, -0.336386741219248, 0.999531381986634],
+      [-0.336386741219248, 1, -0.336590473637676],
+      [0.999531381986634, -0.336590473637676, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 465.397616882762,
+  "fit": {
+    "n_children": 451,
+    "n_obs": 2421,
+    "pma_range_days": [235, 1233],
+    "loglik": -18890.9044531252,
+    "aic": 37813.8089062503,
+    "bic": 37906.4798815614,
+    "spline_only_sd": 845.865234274767,
+    "varexp_pct": 69.7276623159897,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 65.7559641135826,
+      "hi": 73.2387142714612,
+      "se_log_ratio": 0.0628969729793768,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 23,
+      "lo": 67.3175,
+      "hi": 75.1595,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "tanzania-male-preterm__length",
+  "stratum": {
+    "key": "tanzania-male-preterm",
+    "label": "Tanzania, Male, Preterm",
+    "filters": {
+      "site": "tanzania",
+      "sex": "male",
+      "ga": "preterm"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised_log_weeks",
+    "age_center": 4.29777513607845,
+    "age_scale": 0.48281987889667,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.606940073005475, 0.639622798064029],
+    "boundary_knots": [-1.94649845823066, 1.78686917276313],
+    "xoffset": -5.08685798032988e-17,
+    "coef": [8.55556521226932, 20.5980210487565, 10.5790419217103]
+  },
+  "fixed": {
+    "a": 54.4233651306086,
+    "b": -0.269848457819452,
+    "c": 1.0309257256094
+  },
+  "random": {
+    "sd": {
+      "a": 2.42807855429533,
+      "b": 6.94077357370298e-06,
+      "c": 0.0894181160821272
+    },
+    "corr": [
+      [1, -0.200015873495024, 0.597075711506223],
+      [-0.200015873495024, 1, -0.335800689799194],
+      [0.597075711506223, -0.335800689799194, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.79553420270759,
+  "fit": {
+    "n_children": 75,
+    "n_obs": 367,
+    "pma_range_days": [208, 1134],
+    "loglik": -845.781951245295,
+    "aic": 1717.56390249059,
+    "bic": 1768.3336065153,
+    "spline_only_sd": 3.25365683413455,
+    "varexp_pct": 69.5460329585616,
+    "iterations": 4,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 59.7884184413406,
+      "hi": 76.9358957640577,
+      "se_log_ratio": 0.141805503280382,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 28,
+      "lo": 60.47475,
+      "hi": 82.194,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

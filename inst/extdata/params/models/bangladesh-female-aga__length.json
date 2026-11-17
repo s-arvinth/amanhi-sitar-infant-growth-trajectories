@@ -1,0 +1,79 @@
+{
+  "id": "bangladesh-female-aga__length",
+  "stratum": {
+    "key": "bangladesh-female-aga",
+    "label": "Bangladesh, Female, AGA",
+    "filters": {
+      "site": "bangladesh",
+      "sex": "female",
+      "sga": "aga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 594.050675675676,
+    "age_scale": 257.532833973365,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 200,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.718551777731045, 0.379042895171521],
+    "boundary_knots": [-1.58026714262681, 1.87109859698185],
+    "xoffset": 2.11115041200438e-16,
+    "coef": [41.4895604676191, 106.375363474783, 41.8795570107028]
+  },
+  "fixed": {
+    "a": 14.7403080856887,
+    "b": -0.193514965782293,
+    "c": -0.162612299289369
+  },
+  "random": {
+    "sd": {
+      "a": 1.89790467985039,
+      "b": 0.105327819292826,
+      "c": 0.0947681340368629
+    },
+    "corr": [
+      [1, 0.21835287371394, 0.145924170609685],
+      [0.21835287371394, 1, -0.907071378526822],
+      [0.145924170609685, -0.907071378526822, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 1.21300522847469,
+  "fit": {
+    "n_children": 208,
+    "n_obs": 1184,
+    "pma_range_days": [220, 1043],
+    "loglik": -2254.73324965821,
+    "aic": 4535.46649931642,
+    "bic": 4601.46299891719,
+    "spline_only_sd": 2.29809052862209,
+    "varexp_pct": 72.1393605521575,
+    "iterations": 200,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 67.5373620074452,
+      "hi": 76.0889663181193,
+      "se_log_ratio": 0.0779974018047303,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 22,
+      "lo": 48.10525,
+      "hi": 74.68375,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

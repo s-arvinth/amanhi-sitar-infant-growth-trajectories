@@ -1,0 +1,78 @@
+{
+  "id": "tanzania-female__weight",
+  "stratum": {
+    "key": "tanzania-female",
+    "label": "Tanzania, Female",
+    "filters": {
+      "site": "tanzania",
+      "sex": "female"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 4,
+    "outcome_scale": "log",
+    "outlier_rule": "excluding_mildest",
+    "outlier_threshold_sd": 4,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-225.096882709128, -99.0968827091276, 219.903117290872],
+    "boundary_knots": [-429.776882709128, 614.583117290872],
+    "xoffset": 605.096882709128,
+    "coef": [41.2904964995496, 28.4375257770498, 78.6617035021485, 24.3495344411966]
+  },
+  "fixed": {
+    "a": -31.8809171375232,
+    "b": 130.102619994743,
+    "c": -1.11692376722108
+  },
+  "random": {
+    "sd": {
+      "a": 0.113291409236321,
+      "b": 12.5078316884462,
+      "c": 1.08514934030883e-05
+    },
+    "corr": [
+      [1, 0.432233840091332, -0.000703300264453901],
+      [0.432233840091332, 1, -0.00151385496283321],
+      [-0.000703300264453901, -0.00151385496283321, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 0.0831455713798312,
+  "fit": {
+    "n_children": 796,
+    "n_obs": 4459,
+    "pma_range_days": [214, 1181],
+    "loglik": 3683.49824250328,
+    "aic": -7338.99648500656,
+    "bic": -7249.35896774178,
+    "spline_only_sd": 0.137714677911025,
+    "varexp_pct": 63.5483003756759,
+    "iterations": 5,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 60.6498443829628,
+      "hi": 66.2332617326002,
+      "se_log_ratio": 0.0390366547206333,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 14,
+      "lo": -134.39475,
+      "hi": 76.51775,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

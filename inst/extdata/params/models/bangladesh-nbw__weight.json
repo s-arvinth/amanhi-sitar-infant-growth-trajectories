@@ -1,0 +1,78 @@
+{
+  "id": "bangladesh-nbw__weight",
+  "stratum": {
+    "key": "bangladesh-nbw",
+    "label": "Bangladesh, Normal birth weight",
+    "filters": {
+      "site": "bangladesh",
+      "bw": "nbw"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_days",
+    "age_center": 6.30327961136069,
+    "age_scale": 0.447612748704625,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.834852155244112, -0.138579734887437, 0.931476024713806],
+    "boundary_knots": [-1.88859714620278, 1.70246011761213],
+    "xoffset": -6.45910681121635e-16,
+    "coef": [-10227.656901165, -4518.84049363082, -25629.785212801, 11459.6111952978]
+  },
+  "fixed": {
+    "a": 18498.3362190509,
+    "b": -0.70035122037699,
+    "c": -0.809094668040952
+  },
+  "random": {
+    "sd": {
+      "a": 1025.05209326841,
+      "b": 0.160908945397055,
+      "c": 0.0813438724157639
+    },
+    "corr": [
+      [1, 0.893329176486696, 0.741742299099137],
+      [0.893329176486696, 1, 0.512421889103859],
+      [0.741742299099137, 0.512421889103859, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 389.926896302918,
+  "fit": {
+    "n_children": 573,
+    "n_obs": 3296,
+    "pma_range_days": [248, 1102],
+    "loglik": -25418.2980613708,
+    "aic": 50864.5961227415,
+    "bic": 50950.0026312159,
+    "spline_only_sd": 871.101097766112,
+    "varexp_pct": 79.9631584546182,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 77.4499408247107,
+      "hi": 82.1962764712085,
+      "se_log_ratio": 0.060288282575088,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 32,
+      "lo": 72.775,
+      "hi": 82.115,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

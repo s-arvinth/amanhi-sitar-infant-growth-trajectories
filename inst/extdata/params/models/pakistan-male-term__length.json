@@ -1,0 +1,79 @@
+{
+  "id": "pakistan-male-term__length",
+  "stratum": {
+    "key": "pakistan-male-term",
+    "label": "Pakistan, Male, Term",
+    "filters": {
+      "site": "pakistan",
+      "sex": "male",
+      "ga": "term"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 583.968006562756,
+    "age_scale": 256.361923827858,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": -0.456261229500283,
+    "boundary_knots": [-1.41958681355164, 2.68367463921521],
+    "xoffset": 1.02133890312611e-16,
+    "coef": [96261463.5338528, 38761914.8918722]
+  },
+  "fixed": {
+    "a": -59555755.172379,
+    "b": -160.744083738783,
+    "c": -4.09457234883057
+  },
+  "random": {
+    "sd": {
+      "a": 3.38919390279129,
+      "b": 0.0891258654263753,
+      "c": 6.89397895709401e-06
+    },
+    "corr": [
+      [1, 0.881582920068278, 0.104339192497118],
+      [0.881582920068278, 1, 0.0831069736031777],
+      [0.104339192497118, 0.0831069736031777, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.30488448119922,
+  "fit": {
+    "n_children": 464,
+    "n_obs": 2438,
+    "pma_range_days": [259, 1233],
+    "loglik": -4950.51835278415,
+    "aic": 9925.03670556829,
+    "bic": 9994.62390528879,
+    "spline_only_sd": 3.06801256518074,
+    "varexp_pct": 81.9103624861177,
+    "iterations": 10,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 79.5522479799291,
+      "hi": 83.9965300311519,
+      "se_log_ratio": 0.062517188520003,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 200,
+      "success": 55,
+      "lo": -38.517,
+      "hi": 84.736,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

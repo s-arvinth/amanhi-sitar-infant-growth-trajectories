@@ -1,0 +1,78 @@
+{
+  "id": "male-lbw__length",
+  "stratum": {
+    "key": "male-lbw",
+    "label": "Male, Low birth weight",
+    "filters": {
+      "sex": "male",
+      "bw": "lbw"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised_log_days",
+    "age_center": 6.24814177558292,
+    "age_scale": 0.471838427641152,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.658287990771112, 0.54920481593155],
+    "boundary_knots": [-2.00544910524096, 1.92829903462749],
+    "xoffset": -2.2462771468813e-16,
+    "coef": [21.5958247061223, 53.7315309775169, 30.3887760792891]
+  },
+  "fixed": {
+    "a": 45.4014726018938,
+    "b": 0.350223333510828,
+    "c": 0.110083056861174
+  },
+  "random": {
+    "sd": {
+      "a": 2.53299721133709,
+      "b": 9.79074246624506e-08,
+      "c": 0.067258021745166
+    },
+    "corr": [
+      [1, -0.357103900574672, 0.816920531608181],
+      [-0.357103900574672, 1, -0.43713458396563],
+      [0.816920531608181, -0.43713458396563, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.38744215788211,
+  "fit": {
+    "n_children": 271,
+    "n_obs": 1417,
+    "pma_range_days": [214, 1198],
+    "loglik": -2916.67901460284,
+    "aic": 5859.35802920568,
+    "bic": 5927.68989332166,
+    "spline_only_sd": 2.73633082023351,
+    "varexp_pct": 74.2905628457522,
+    "iterations": 4,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 69.5442403121016,
+      "hi": 78.2972033677146,
+      "se_log_ratio": 0.0864372447128763,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 55,
+      "lo": 59.5115,
+      "hi": 79.6115,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

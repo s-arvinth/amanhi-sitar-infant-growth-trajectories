@@ -1,0 +1,78 @@
+{
+  "id": "tanzania-lbw__weight",
+  "stratum": {
+    "key": "tanzania-lbw",
+    "label": "Tanzania, Low birth weight",
+    "filters": {
+      "site": "tanzania",
+      "bw": "lbw"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_days",
+    "age_center": 6.24119833173642,
+    "age_scale": 0.484955463002354,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": -0.0964934445980224,
+    "boundary_knots": [-2.23458527055051, 1.8622542976399],
+    "xoffset": 3.29138574866648e-16,
+    "coef": [647.679395824551, 357.673004131926]
+  },
+  "fixed": {
+    "a": 6369.33562772839,
+    "b": -0.179801666125533,
+    "c": 2.91971237293323
+  },
+  "random": {
+    "sd": {
+      "a": 517.988512006942,
+      "b": 0.105166369002752,
+      "c": 0.158938860227018
+    },
+    "corr": [
+      [1, -0.530183722565385, 0.933076651003308],
+      [-0.530183722565385, 1, -0.795453707925564],
+      [0.933076651003308, -0.795453707925564, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 639.351826552041,
+  "fit": {
+    "n_children": 108,
+    "n_obs": 542,
+    "pma_range_days": [186, 1176],
+    "loglik": -4371.54322699266,
+    "aic": 8767.08645398532,
+    "bic": 8818.62964600259,
+    "spline_only_sd": 1042.81780807117,
+    "varexp_pct": 62.4108121407469,
+    "iterations": 6,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 58.260210841378,
+      "hi": 66.1486779784954,
+      "se_log_ratio": 0.0534379582779848,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 72,
+      "lo": 54.9575,
+      "hi": 71.1545,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

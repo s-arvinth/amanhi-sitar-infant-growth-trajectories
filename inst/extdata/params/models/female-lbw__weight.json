@@ -1,0 +1,78 @@
+{
+  "id": "female-lbw__weight",
+  "stratum": {
+    "key": "female-lbw",
+    "label": "Female, Low birth weight",
+    "filters": {
+      "sex": "female",
+      "bw": "lbw"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "months",
+    "age_center": 0,
+    "age_scale": 30.4375,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": -3.08317419394174,
+    "boundary_knots": [-14.2325787113955, 19.795183095586],
+    "xoffset": 19.0831741939417,
+    "coef": [42900.7578095474, 18718.6166920814]
+  },
+  "fixed": {
+    "a": -20556.7526988632,
+    "b": -16.1479237048646,
+    "c": -0.147468821429414
+  },
+  "random": {
+    "sd": {
+      "a": 1105.30360851118,
+      "b": 4.25046981197723e-07,
+      "c": 0.000110059725270621
+    },
+    "corr": [
+      [1, 0.0136189933613914, -0.785627536863535],
+      [0.0136189933613914, 1, -0.0130180791372637],
+      [-0.785627536863535, -0.0130180791372637, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 534.292339936586,
+  "fit": {
+    "n_children": 348,
+    "n_obs": 1886,
+    "pma_range_days": [186, 1145],
+    "loglik": -15066.4228847429,
+    "aic": 30156.8457694857,
+    "bic": 30223.3523310441,
+    "spline_only_sd": 950.074111450027,
+    "varexp_pct": 68.374097530245,
+    "iterations": 5,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 65.530087965717,
+      "hi": 70.9834563537126,
+      "se_log_ratio": 0.0439338496642519,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 45,
+      "lo": 24.101,
+      "hi": 79.968,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

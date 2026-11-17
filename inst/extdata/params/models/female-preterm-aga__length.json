@@ -1,0 +1,79 @@
+{
+  "id": "female-preterm-aga__length",
+  "stratum": {
+    "key": "female-preterm-aga",
+    "label": "Female, Preterm, AGA",
+    "filters": {
+      "sex": "female",
+      "ga": "preterm",
+      "sga": "aga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-224.304405874499, -104.304405874499, 229.695594125501],
+    "boundary_knots": [-414.784405874499, 597.175594125501],
+    "xoffset": 563.304405874499,
+    "coef": [22200313.9869956, 10571153.3052354, 56028713.4133484, 1407.90168669969]
+  },
+  "fixed": {
+    "a": -22200360.5123974,
+    "b": -671.609033511789,
+    "c": -0.225835707790759
+  },
+  "random": {
+    "sd": {
+      "a": 2.53087421317355,
+      "b": 4.3545901029725e-12,
+      "c": 2.54891067047153e-06
+    },
+    "corr": [
+      [1, 9.74853551496522e-08, -0.0115856773972896],
+      [9.74853551496522e-08, 1, -8.35901091557939e-06],
+      [-0.0115856773972896, -8.35901091557939e-06, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 2.11101395894711,
+  "fit": {
+    "n_children": 140,
+    "n_obs": 749,
+    "pma_range_days": [186, 1123],
+    "loglik": -1770.46182822375,
+    "aic": 3568.9236564475,
+    "bic": 3633.58600221675,
+    "spline_only_sd": 3.33947515864708,
+    "varexp_pct": 60.0399727538597,
+    "iterations": 8,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 51.8312785307407,
+      "hi": 66.8497786778223,
+      "se_log_ratio": 0.0953215523573617,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 13,
+      "lo": 55.008,
+      "hi": 80.18,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

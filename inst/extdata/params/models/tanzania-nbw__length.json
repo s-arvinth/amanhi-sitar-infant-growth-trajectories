@@ -1,0 +1,78 @@
+{
+  "id": "tanzania-nbw__length",
+  "stratum": {
+    "key": "tanzania-nbw",
+    "label": "Tanzania, Normal birth weight",
+    "filters": {
+      "site": "tanzania",
+      "bw": "nbw"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised_log_weeks",
+    "age_center": 4.36471943863262,
+    "age_scale": 0.452324484212837,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.79011034306952, -0.190286313070934, 0.910850996457784],
+    "boundary_knots": [-2.22930027806673, 1.8521492431797],
+    "xoffset": 6.90976662202865e-16,
+    "coef": [416801.847077913, 302468.147826072, 783100.815258485, 182369.924559761]
+  },
+  "fixed": {
+    "a": -416352.130963525,
+    "b": 0.97445255765115,
+    "c": -3.05063838036609
+  },
+  "random": {
+    "sd": {
+      "a": 5.05834511223476,
+      "b": 0.261355202777794,
+      "c": 1.95491282328647e-06
+    },
+    "corr": [
+      [1, 0.999981619275563, -0.00065005608082879],
+      [0.999981619275563, 1, -0.000642266292363782],
+      [-0.00065005608082879, -0.000642266292363782, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 2.18034461392605,
+  "fit": {
+    "n_children": 1442,
+    "n_obs": 7825,
+    "pma_range_days": [208, 1181],
+    "loglik": -18746.0117362853,
+    "aic": 37520.0234725706,
+    "bic": 37617.5345787863,
+    "spline_only_sd": 3.09708663985859,
+    "varexp_pct": 50.4385991480041,
+    "iterations": 12,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 47.420700333894,
+      "hi": 53.2832793511771,
+      "se_log_ratio": 0.0301582539162207,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 6,
+      "lo": 5.22875,
+      "hi": 67.24125,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

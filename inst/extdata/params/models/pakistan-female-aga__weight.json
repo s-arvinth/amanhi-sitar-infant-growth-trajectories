@@ -1,0 +1,79 @@
+{
+  "id": "pakistan-female-aga__weight",
+  "stratum": {
+    "key": "pakistan-female-aga",
+    "label": "Pakistan, Female, AGA",
+    "filters": {
+      "site": "pakistan",
+      "sex": "female",
+      "sga": "aga"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_months",
+    "age_center": 2.90494639110402,
+    "age_scale": 0.432151863147204,
+    "df": 6,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-1.29662947489015, -0.730426241078192, -0.266528022141641, 0.460880965953266, 1.06133850564475],
+    "boundary_knots": [-1.96524845135562, 2.01967771758504],
+    "xoffset": -4.19965302687912e-16,
+    "coef": [6582275343.85618, 6582278174.86171, 6582281798.66176, 4433819468.46, 12225351754.9684, 3087679698.11463]
+  },
+  "fixed": {
+    "a": -6582275544.18045,
+    "b": -1.21573222289984,
+    "c": -0.204696132553636
+  },
+  "random": {
+    "sd": {
+      "a": 1283.813829961,
+      "b": 0.271721591463673,
+      "c": 0.164402740138743
+    },
+    "corr": [
+      [1, 0.991052038362249, -0.2312172305285],
+      [0.991052038362249, 1, -0.358626778418289],
+      [-0.2312172305285, -0.358626778418289, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 420.120119435751,
+  "fit": {
+    "n_children": 360,
+    "n_obs": 1989,
+    "pma_range_days": [223, 1218],
+    "loglik": -15807.6018114004,
+    "aic": 31647.2036228009,
+    "bic": 31736.7298192625,
+    "spline_only_sd": 896.915255965988,
+    "varexp_pct": 78.0596203481314,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 74.7635270293397,
+      "hi": 80.925216458426,
+      "se_log_ratio": 0.0714089435930146,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 15,
+      "lo": 63.055,
+      "hi": 82.142,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "tanzania-female__length",
+  "stratum": {
+    "key": "tanzania-female",
+    "label": "Tanzania, Female",
+    "filters": {
+      "site": "tanzania",
+      "sex": "female"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 602.684919408255,
+    "age_scale": 262.793018091753,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 1e-05
+  },
+  "spline": {
+    "knots": [-0.854988161556903, -0.383133920906164, 0.845970270466324],
+    "boundary_knots": [-1.73705116948304, 2.35209856441441],
+    "xoffset": 9.61219279143117e-15,
+    "coef": [72.5264599846193, 76.3719091391274, 106.439584619555, -7.72309628188854]
+  },
+  "fixed": {
+    "a": -0.414836321165156,
+    "b": 0.869315758433581,
+    "c": -0.655903324075118
+  },
+  "random": {
+    "sd": {
+      "a": 3.70791600570678,
+      "b": 0.105112974502584,
+      "c": 2.43830111474338e-06
+    },
+    "corr": [
+      [1, 0.999882849197189, -0.000571517379902792],
+      [0.999882849197189, 1, -0.000595844139589426],
+      [-0.000571517379902792, -0.000595844139589426, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 2.20697114639966,
+  "fit": {
+    "n_children": 831,
+    "n_obs": 4529,
+    "pma_range_days": [186, 1181],
+    "loglik": -10825.1992466188,
+    "aic": 21678.3984932377,
+    "bic": 21768.2540834474,
+    "spline_only_sd": 3.27236781512163,
+    "varexp_pct": 54.5149071637266,
+    "iterations": 11,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 50.7608391618749,
+      "hi": 57.9827593503076,
+      "se_log_ratio": 0.0404615390757184,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 0,
+      "lo": null,
+      "hi": null,
+      "quality": "not estimable",
+      "environment": "R 4.4.2, nlme 3.1-166 (macOS)"
+    }
+  }
+}

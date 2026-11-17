@@ -1,0 +1,78 @@
+{
+  "id": "bangladesh-lbw__weight",
+  "stratum": {
+    "key": "bangladesh-lbw",
+    "label": "Bangladesh, Low birth weight",
+    "filters": {
+      "site": "bangladesh",
+      "bw": "lbw"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 623.000848896435,
+    "age_scale": 256.934346250265,
+    "df": 5,
+    "outcome_scale": "raw",
+    "outlier_rule": "all_flagged",
+    "outlier_threshold_sd": 2,
+    "random": "a+b+c",
+    "max_iter": 200,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-1.00415087613522, -0.57213389740136, 0.167354624755704, 0.889718149557553],
+    "boundary_knots": [-1.6815223624311, 1.8955782214853],
+    "xoffset": -9.95740755076881e-17,
+    "coef": [19831778527.9644, 19831794388.5707, 13533676814.0412, 36951061666.4812, 9010652529.17662]
+  },
+  "fixed": {
+    "a": -19831788319.8353,
+    "b": -1.52642515528412,
+    "c": -0.576127026173793
+  },
+  "random": {
+    "sd": {
+      "a": 791.131976113904,
+      "b": 0.123530267961727,
+      "c": 0.0717919641130643
+    },
+    "corr": [
+      [1, 0.938714419094933, 0.987840846789335],
+      [0.938714419094933, 1, 0.881978428965769],
+      [0.987840846789335, 0.881978428965769, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 306.503090169037,
+  "fit": {
+    "n_children": 236,
+    "n_obs": 1178,
+    "pma_range_days": [225, 1076],
+    "loglik": -8884.49165127363,
+    "aic": 17798.9833025473,
+    "bic": 17875.0569030104,
+    "spline_only_sd": 783.13395133172,
+    "varexp_pct": 84.6821571362499,
+    "iterations": 200,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 81.7010454346079,
+      "hi": 87.1776112039593,
+      "se_log_ratio": 0.0907273374903642,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 31,
+      "lo": 78.8425,
+      "hi": 87.89,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

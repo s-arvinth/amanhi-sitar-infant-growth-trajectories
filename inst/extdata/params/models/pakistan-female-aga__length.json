@@ -1,0 +1,79 @@
+{
+  "id": "pakistan-female-aga__length",
+  "stratum": {
+    "key": "pakistan-female-aga",
+    "label": "Pakistan, Female, AGA",
+    "filters": {
+      "site": "pakistan",
+      "sex": "female",
+      "sga": "aga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 200,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": -114.378680203046,
+    "boundary_knots": [-394.678680203046, 679.921319796954],
+    "xoffset": 577.878680203046,
+    "coef": [212.588802619687, 94.2491925425277]
+  },
+  "fixed": {
+    "a": -66.6402127466497,
+    "b": -461.70044545344,
+    "c": 0.097234246069345
+  },
+  "random": {
+    "sd": {
+      "a": 3.04110005144341,
+      "b": 18.2859749898966,
+      "c": 0.027776690248493
+    },
+    "corr": [
+      [1, 0.999998505017017, 0.995163794448128],
+      [0.999998505017017, 1, 0.995091572338078],
+      [0.995163794448128, 0.995091572338078, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.31702103668099,
+  "fit": {
+    "n_children": 360,
+    "n_obs": 1970,
+    "pma_range_days": [223, 1218],
+    "loglik": -3885.3284020743,
+    "aic": 7794.65680414859,
+    "bic": 7861.68627000938,
+    "spline_only_sd": 2.90785734505423,
+    "varexp_pct": 79.4865252980265,
+    "iterations": 66,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 76.2384265540143,
+      "hi": 82.2906237541437,
+      "se_log_ratio": 0.0749937459311307,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 26,
+      "lo": 75.3825,
+      "hi": 82.09375,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

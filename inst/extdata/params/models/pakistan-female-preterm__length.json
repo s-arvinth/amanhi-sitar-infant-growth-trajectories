@@ -1,0 +1,79 @@
+{
+  "id": "pakistan-female-preterm__length",
+  "stratum": {
+    "key": "pakistan-female-preterm",
+    "label": "Pakistan, Female, Preterm",
+    "filters": {
+      "site": "pakistan",
+      "sex": "female",
+      "ga": "preterm"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-209.535279805353, 74.1313868613138],
+    "boundary_knots": [-364.281946472019, 501.87805352798],
+    "xoffset": 555.201946472019,
+    "coef": [49.2775476171687, 112.592530542732, 48.1635379968836]
+  },
+  "fixed": {
+    "a": 7.41826216397481,
+    "b": -41.7954652916923,
+    "c": -0.288431498582073
+  },
+  "random": {
+    "sd": {
+      "a": 4.39424519671684,
+      "b": 26.1628182761926,
+      "c": 1.91397183459656e-06
+    },
+    "corr": [
+      [1, 0.946255863112702, -0.00617580098716826],
+      [0.946255863112702, 1, -0.00685956565027985],
+      [-0.00617580098716826, -0.00685956565027985, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.54420167334162,
+  "fit": {
+    "n_children": 81,
+    "n_obs": 411,
+    "pma_range_days": [223, 1025],
+    "loglik": -895.903698646461,
+    "aic": 1817.80739729292,
+    "bic": 1870.04910908137,
+    "spline_only_sd": 3.35640810033672,
+    "varexp_pct": 78.8330386705505,
+    "iterations": 9,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 71.1886878509216,
+      "hi": 84.4491549151209,
+      "se_log_ratio": 0.157309466717849,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 12,
+      "lo": -36.411,
+      "hi": 81.39875,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

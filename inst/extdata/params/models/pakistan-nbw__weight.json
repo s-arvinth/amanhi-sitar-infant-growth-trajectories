@@ -1,0 +1,78 @@
+{
+  "id": "pakistan-nbw__weight",
+  "stratum": {
+    "key": "pakistan-nbw",
+    "label": "Pakistan, Normal birth weight",
+    "filters": {
+      "site": "pakistan",
+      "bw": "nbw"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_months",
+    "age_center": 2.91311396150584,
+    "age_scale": 0.429959744022045,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": -0.268180681603667,
+    "boundary_knots": [-1.82940808987663, 2.03348451017594],
+    "xoffset": -4.46182820971254e-16,
+    "coef": [37439.3688024038, 16350.8043321798]
+  },
+  "fixed": {
+    "a": -17051.3988371476,
+    "b": -1.77504007813912,
+    "c": -0.0845223575225538
+  },
+  "random": {
+    "sd": {
+      "a": 2.31261529234133e-06,
+      "b": 1.26003309491358e-06,
+      "c": 0.202409022663166
+    },
+    "corr": [
+      [1, -0.31230438938583, 0.988994108483328],
+      [-0.31230438938583, 1, -0.315785296579882],
+      [0.988994108483328, -0.315785296579882, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 530.003077182,
+  "fit": {
+    "n_children": 791,
+    "n_obs": 4343,
+    "pma_range_days": [241, 1233],
+    "loglik": -34384.8611568401,
+    "aic": 68793.7223136802,
+    "bic": 68870.2381612706,
+    "spline_only_sd": 957.481261991384,
+    "varexp_pct": 69.3594740936265,
+    "iterations": 4,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 66.7112372835483,
+      "hi": 71.797034458263,
+      "se_log_ratio": 0.0422940690314729,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 36,
+      "lo": 0.942500000000003,
+      "hi": 76.30875,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

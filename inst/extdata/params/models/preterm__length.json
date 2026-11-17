@@ -1,0 +1,77 @@
+{
+  "id": "preterm__length",
+  "stratum": {
+    "key": "preterm",
+    "label": "Preterm",
+    "filters": {
+      "ga": "preterm"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 592.235812672176,
+    "age_scale": 259.725952885116,
+    "df": 6,
+    "outcome_scale": "log",
+    "outlier_rule": "all_flagged",
+    "outlier_threshold_sd": 2,
+    "random": "a+b+c",
+    "max_iter": 200,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-1.02506434075897, -0.655443981554958, 0.0645456764778486, 0.730632365460071, 1.4159701148175],
+    "boundary_knots": [-1.59797589752518, 2.2275948202363],
+    "xoffset": 1.10174414548672e-16,
+    "coef": [-61282.4217757645, -61282.0330375004, -61281.9561348083, -42745.2019317475, -114007.463642961, -27092.7986957003]
+  },
+  "fixed": {
+    "a": 61286.2124552829,
+    "b": -0.762729846285193,
+    "c": -0.370461350073541
+  },
+  "random": {
+    "sd": {
+      "a": 0.0472421390611511,
+      "b": 0.0538092085285909,
+      "c": 6.85756993046629e-07
+    },
+    "corr": [
+      [1, 0.487221330921788, 0.000398751862909416],
+      [0.487221330921788, 1, -0.00544577679044746],
+      [0.000398751862909416, -0.00544577679044746, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 0.018745992943325,
+  "fit": {
+    "n_children": 370,
+    "n_obs": 1815,
+    "pma_range_days": [214, 1134],
+    "loglik": 3847.36313119682,
+    "aic": -7662.72626239365,
+    "bic": -7574.66481044647,
+    "spline_only_sd": 0.0467743125416402,
+    "varexp_pct": 83.9379093754057,
+    "iterations": 100,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 81.393857246658,
+      "hi": 86.1341085762475,
+      "se_log_ratio": 0.0750152580758874,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 33,
+      "lo": 63.99,
+      "hi": 89.278,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

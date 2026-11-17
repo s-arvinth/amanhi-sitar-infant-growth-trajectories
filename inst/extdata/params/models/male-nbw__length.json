@@ -1,0 +1,78 @@
+{
+  "id": "male-nbw__length",
+  "stratum": {
+    "key": "male-nbw",
+    "label": "Male, Normal birth weight",
+    "filters": {
+      "sex": "male",
+      "bw": "nbw"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 594.804176872502,
+    "age_scale": 260.115892751226,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.737379691966545, 0.403137573352559],
+    "boundary_knots": [-1.64466758392826, 2.61112773980741],
+    "xoffset": -1.69739656302339e-16,
+    "coef": [23.8460239505759, 57.1445449125787, 27.8533245685023]
+  },
+  "fixed": {
+    "a": 39.676935372054,
+    "b": -0.379570885805386,
+    "c": 0.404423035037369
+  },
+  "random": {
+    "sd": {
+      "a": 1.67086152156533,
+      "b": 0.056848020542076,
+      "c": 0.106887558128379
+    },
+    "corr": [
+      [1, -0.53300593917049, 0.620185553315291],
+      [-0.53300593917049, 1, -0.993685375295698],
+      [0.620185553315291, -0.993685375295698, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.67718439705268,
+  "fit": {
+    "n_children": 1423,
+    "n_obs": 7757,
+    "pma_range_days": [208, 1233],
+    "loglik": -16874.6029159196,
+    "aic": 33775.2058318391,
+    "bic": 33865.6383940655,
+    "spline_only_sd": 2.78012985984322,
+    "varexp_pct": 63.6058599148038,
+    "iterations": 34,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 61.065297688176,
+      "hi": 65.9806456992316,
+      "se_log_ratio": 0.0344276368439261,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 29,
+      "lo": 41.621,
+      "hi": 66.44,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

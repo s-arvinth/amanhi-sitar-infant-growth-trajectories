@@ -1,0 +1,79 @@
+{
+  "id": "bangladesh-female-preterm__length",
+  "stratum": {
+    "key": "bangladesh-female-preterm",
+    "label": "Bangladesh, Female, Preterm",
+    "filters": {
+      "site": "bangladesh",
+      "sex": "female",
+      "ga": "preterm"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 576.76821192053,
+    "age_scale": 256.465884831699,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.888103351718683, -0.207700965590359, 0.88113780991872],
+    "boundary_knots": [-1.51914244725454, 1.93815948817389],
+    "xoffset": 1.27097215202652e-16,
+    "coef": [41.3562329775787, 38.8172943347542, 75.2735420274185, 37.437444833198]
+  },
+  "fixed": {
+    "a": 24.0722794294769,
+    "b": -0.253790052384866,
+    "c": 0.0176445332927641
+  },
+  "random": {
+    "sd": {
+      "a": 2.57136385035548,
+      "b": 1.15664377516282e-09,
+      "c": 0.0303578029708922
+    },
+    "corr": [
+      [1, -0.525017025405661, 0.832389910761676],
+      [-0.525017025405661, 1, -0.630857700609615],
+      [0.832389910761676, -0.630857700609615, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.39382106781794,
+  "fit": {
+    "n_children": 58,
+    "n_obs": 302,
+    "pma_range_days": [220, 1041],
+    "loglik": -614.209793215156,
+    "aic": 1256.41958643031,
+    "bic": 1308.36556467356,
+    "spline_only_sd": 2.87883834696867,
+    "varexp_pct": 76.558818833519,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 66.5169322371592,
+      "hi": 83.5890492958473,
+      "se_log_ratio": 0.181910977876177,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 200,
+      "success": 51,
+      "lo": 70.0275,
+      "hi": 85.35,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

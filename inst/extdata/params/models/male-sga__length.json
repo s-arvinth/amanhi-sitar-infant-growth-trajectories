@@ -1,0 +1,78 @@
+{
+  "id": "male-sga__length",
+  "stratum": {
+    "key": "male-sga",
+    "label": "Male, SGA",
+    "filters": {
+      "sex": "male",
+      "sga": "sga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 589.973837209302,
+    "age_scale": 258.858893242269,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": -0.370757349717474,
+    "boundary_knots": [-1.52551775317882, 2.63829515083154],
+    "xoffset": -2.73988875088835e-17,
+    "coef": [218.369894346162, 94.6644203985733]
+  },
+  "fixed": {
+    "a": -70.6834351618614,
+    "b": -1.81192608710744,
+    "c": 0.20452272304097
+  },
+  "random": {
+    "sd": {
+      "a": 3.11621613396739,
+      "b": 0.0862494984026005,
+      "c": 5.51074621170223e-06
+    },
+    "corr": [
+      [1, 0.9999578123978, -0.000118183561482372],
+      [0.9999578123978, 1, -0.000130384675345853],
+      [-0.000118183561482372, -0.000130384675345853, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.37124993294051,
+  "fit": {
+    "n_children": 451,
+    "n_obs": 2408,
+    "pma_range_days": [235, 1233],
+    "loglik": -4728.47477159814,
+    "aic": 9480.94954319629,
+    "bic": 9550.38816487343,
+    "spline_only_sd": 2.98734052028027,
+    "varexp_pct": 78.930036691704,
+    "iterations": 16,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 76.5795643880233,
+      "hi": 81.0446158573619,
+      "se_log_ratio": 0.0539594242858609,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 46,
+      "lo": 36.08,
+      "hi": 82.8475,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

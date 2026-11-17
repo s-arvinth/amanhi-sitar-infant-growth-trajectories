@@ -1,0 +1,78 @@
+{
+  "id": "tanzania-nbw__weight",
+  "stratum": {
+    "key": "tanzania-nbw",
+    "label": "Tanzania, Normal birth weight",
+    "filters": {
+      "site": "tanzania",
+      "bw": "nbw"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 600.740163515585,
+    "age_scale": 262.968117707156,
+    "df": 3,
+    "outcome_scale": "log",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.732941183882308, 0.453514431803569],
+    "boundary_knots": [-1.64149238804792, 2.35458139139871],
+    "xoffset": -4.30100564170652e-17,
+    "coef": [2.497085303374, 6.9434828819118, 2.1990604809847]
+  },
+  "fixed": {
+    "a": 5.43198696846831,
+    "b": -0.28641479394423,
+    "c": -0.251557476607762
+  },
+  "random": {
+    "sd": {
+      "a": 0.108192690704589,
+      "b": 0.111464939592621,
+      "c": 0.078243074358842
+    },
+    "corr": [
+      [1, 0.915216122768317, -0.122704977138709],
+      [0.915216122768317, 1, -0.391171372946577],
+      [-0.122704977138709, -0.391171372946577, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 0.0793592715489699,
+  "fit": {
+    "n_children": 1442,
+    "n_obs": 7828,
+    "pma_range_days": [208, 1181],
+    "loglik": 6931.60253312093,
+    "aic": -13837.2050662419,
+    "bic": -13746.6540559712,
+    "spline_only_sd": 0.127046964779965,
+    "varexp_pct": 60.9818425008241,
+    "iterations": 3,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 59.6515238557336,
+      "hi": 62.2682995712878,
+      "se_log_ratio": 0.0171053639679374,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 11,
+      "lo": -28.5125,
+      "hi": 64.805,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

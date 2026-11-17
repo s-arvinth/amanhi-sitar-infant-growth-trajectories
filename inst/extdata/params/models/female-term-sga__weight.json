@@ -1,0 +1,79 @@
+{
+  "id": "female-term-sga__weight",
+  "stratum": {
+    "key": "female-term-sga",
+    "label": "Female, Term, SGA",
+    "filters": {
+      "sex": "female",
+      "ga": "term",
+      "sga": "sga"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 598.047501032631,
+    "age_scale": 258.997879261062,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.884360527144541, -0.359259702427301, 0.876271649848559],
+    "boundary_knots": [-1.44606396817295, 2.35690153413214],
+    "xoffset": 4.45034539204007e-17,
+    "coef": [3034254790.40836, 2123924164.52541, 5614601299.07593, 1364277898.49248]
+  },
+  "fixed": {
+    "a": -3034261122.43049,
+    "b": -1.89913491156444,
+    "c": 0.179294450285678
+  },
+  "random": {
+    "sd": {
+      "a": 1066.90803207361,
+      "b": 0.120107991687334,
+      "c": 9.022014780988e-11
+    },
+    "corr": [
+      [1, 0.999880465802338, 1.11313446865269e-07],
+      [0.999880465802338, 1, 1.11559165584939e-07],
+      [1.11313446865269e-07, 1.11559165584939e-07, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 487.216671535166,
+  "fit": {
+    "n_children": 436,
+    "n_obs": 2421,
+    "pma_range_days": [260, 1172],
+    "loglik": -18970.5238458106,
+    "aic": 37969.0476916212,
+    "bic": 38050.1347950184,
+    "spline_only_sd": 875.588816535362,
+    "varexp_pct": 69.0369403630871,
+    "iterations": 26,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 64.3549509820291,
+      "hi": 73.1039488374479,
+      "se_log_ratio": 0.0718445869486592,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 39,
+      "lo": 53.4395,
+      "hi": 77.1995,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

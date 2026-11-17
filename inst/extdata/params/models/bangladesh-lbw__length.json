@@ -1,0 +1,78 @@
+{
+  "id": "bangladesh-lbw__length",
+  "stratum": {
+    "key": "bangladesh-lbw",
+    "label": "Bangladesh, Low birth weight",
+    "filters": {
+      "site": "bangladesh",
+      "bw": "lbw"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 589.370865587614,
+    "age_scale": 259.023115442786,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.733670166577304, 0.385921030927445],
+    "boundary_knots": [-1.5702492995358, 2.01136154787492],
+    "xoffset": 1.45328431517069e-16,
+    "coef": [21.6050910425002, 48.9369202153459, 22.9711057752562]
+  },
+  "fixed": {
+    "a": 39.8481022132319,
+    "b": -0.428504480689236,
+    "c": 0.470089282596746
+  },
+  "random": {
+    "sd": {
+      "a": 2.1859230265612,
+      "b": 3.30913921090718e-09,
+      "c": 0.0550251925120203
+    },
+    "corr": [
+      [1, 0.76825397291353, 0.773685381151327],
+      [0.76825397291353, 1, 0.99297999795081],
+      [0.773685381151327, 0.99297999795081, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.24229163824428,
+  "fit": {
+    "n_children": 260,
+    "n_obs": 1421,
+    "pma_range_days": [217, 1076],
+    "loglik": -2760.16522995069,
+    "aic": 5546.33045990139,
+    "bic": 5614.69896956665,
+    "spline_only_sd": 2.54898667823569,
+    "varexp_pct": 76.2473541980007,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 72.2534475076497,
+      "hi": 79.666368182109,
+      "se_log_ratio": 0.0792947303568707,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 24,
+      "lo": 63.1505,
+      "hi": 77.90875,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

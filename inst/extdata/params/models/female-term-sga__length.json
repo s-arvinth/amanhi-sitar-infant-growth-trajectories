@@ -1,0 +1,79 @@
+{
+  "id": "female-term-sga__length",
+  "stratum": {
+    "key": "female-term-sga",
+    "label": "Female, Term, SGA",
+    "filters": {
+      "sex": "female",
+      "ga": "term",
+      "sga": "sga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "days",
+    "age_center": 0,
+    "age_scale": 1,
+    "df": 3,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-187.631382316314, 100.701951017019],
+    "boundary_knots": [-374.111382316314, 610.848617683686],
+    "xoffset": 597.631382316314,
+    "coef": [38.9496587626392, 111.858755148485, 53.5760008612295]
+  },
+  "fixed": {
+    "a": 16.3140240362876,
+    "b": 3.30385304395341,
+    "c": -0.362822860505642
+  },
+  "random": {
+    "sd": {
+      "a": 2.58272417009601,
+      "b": 31.3747771006373,
+      "c": 0.0872591620969278
+    },
+    "corr": [
+      [1, 0.381336764965451, 0.139015535070849],
+      [0.381336764965451, 1, -0.8382134839865],
+      [0.139015535070849, -0.8382134839865, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 1.55049407356206,
+  "fit": {
+    "n_children": 436,
+    "n_obs": 2409,
+    "pma_range_days": [260, 1172],
+    "loglik": -5111.45344412972,
+    "aic": 10248.9068882594,
+    "bic": 10324.1374592934,
+    "spline_only_sd": 2.69202708236584,
+    "varexp_pct": 66.8272579387578,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 62.2632330075781,
+      "hi": 70.8392927225936,
+      "se_log_ratio": 0.0657685482377265,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 19,
+      "lo": 57.3845,
+      "hi": 71.755,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

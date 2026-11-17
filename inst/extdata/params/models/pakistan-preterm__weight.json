@@ -1,0 +1,78 @@
+{
+  "id": "pakistan-preterm__weight",
+  "stratum": {
+    "key": "pakistan-preterm",
+    "label": "Pakistan, Preterm",
+    "filters": {
+      "site": "pakistan",
+      "ga": "preterm"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "months",
+    "age_center": 0,
+    "age_scale": 30.4375,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-7.33805277542444, -3.83907946946961, 7.64346673176242],
+    "boundary_knots": [-12.2425291614614, 19.0530765880253],
+    "xoffset": 18.3442129396955,
+    "coef": [643037062.829501, 460409810.611756, 1192131049.20326, 276605389.792995]
+  },
+  "fixed": {
+    "a": -643038621.87561,
+    "b": -26.8161936053396,
+    "c": -1.26213430999857
+  },
+  "random": {
+    "sd": {
+      "a": 1303.42347900759,
+      "b": 1.0152888949094,
+      "c": 1.19391426707055e-09
+    },
+    "corr": [
+      [1, 0.999419472149689, 4.86601942372081e-07],
+      [0.999419472149689, 1, 4.62350846446668e-07],
+      [4.86601942372081e-07, 4.62350846446668e-07, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 503.765552739907,
+  "fit": {
+    "n_children": 167,
+    "n_obs": 858,
+    "pma_range_days": [221, 1103],
+    "loglik": -6791.43880621815,
+    "aic": 13610.8776124363,
+    "bic": 13677.4420698291,
+    "spline_only_sd": 1024.53221890878,
+    "varexp_pct": 75.8228172167602,
+    "iterations": 30,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 70.1672146834868,
+      "hi": 80.4062489930959,
+      "se_log_ratio": 0.107244203556852,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 9,
+      "lo": 64.404,
+      "hi": 80.004,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

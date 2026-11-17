@@ -1,0 +1,79 @@
+{
+  "id": "bangladesh-female-term__weight",
+  "stratum": {
+    "key": "bangladesh-female-term",
+    "label": "Bangladesh, Female, Term",
+    "filters": {
+      "site": "bangladesh",
+      "sex": "female",
+      "ga": "term"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 605.959745762712,
+    "age_scale": 255.669203249819,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": 0.0744722242462794,
+    "boundary_knots": [-1.49036231552062, 2.21426846503731],
+    "xoffset": -9.83215171826283e-18,
+    "coef": [34954094358.2712, 12293642133.1032]
+  },
+  "fixed": {
+    "a": -21084956252.8288,
+    "b": -169.807535039798,
+    "c": -4.34075764344699
+  },
+  "random": {
+    "sd": {
+      "a": 997.233382971075,
+      "b": 0.104224939191203,
+      "c": 0.000115591051322284
+    },
+    "corr": [
+      [1, 0.981277522786387, 0.123307089438977],
+      [0.981277522786387, 1, 0.0334964027023961],
+      [0.123307089438977, 0.0334964027023961, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 409.466574097647,
+  "fit": {
+    "n_children": 422,
+    "n_obs": 2360,
+    "pma_range_days": [260, 1137],
+    "loglik": -18230.1018735499,
+    "aic": 36484.2037470998,
+    "bic": 36553.400749876,
+    "spline_only_sd": 928.575539253336,
+    "varexp_pct": 80.5552469767764,
+    "iterations": 19,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 77.326135824526,
+      "hi": 83.3244824433963,
+      "se_log_ratio": 0.0783855290968629,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 26,
+      "lo": 50.32375,
+      "hi": 84.6175,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

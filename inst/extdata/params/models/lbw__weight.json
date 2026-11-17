@@ -1,0 +1,77 @@
+{
+  "id": "lbw__weight",
+  "stratum": {
+    "key": "lbw",
+    "label": "Low birth weight",
+    "filters": {
+      "bw": "lbw"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 605.715937838815,
+    "age_scale": 260.122894037764,
+    "df": 6,
+    "outcome_scale": "log",
+    "outlier_rule": "all_flagged",
+    "outlier_threshold_sd": 2,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-1.07532225824846, -0.671666899928653, 0.0510684083011042, 0.716138665342317, 1.39658626936714],
+    "boundary_knots": [-1.65720106810834, 2.42825247849766],
+    "xoffset": -1.00303923670631e-16,
+    "coef": [137394.783720353, 137398.03895084, 137398.343351875, 92857.0091694009, 255859.507351701, 63479.2629824006]
+  },
+  "fixed": {
+    "a": -137389.532992313,
+    "b": -1.25667718625676,
+    "c": -0.152010862508938
+  },
+  "random": {
+    "sd": {
+      "a": 0.116706987857422,
+      "b": 0.0533086618796369,
+      "c": 1.43583025113561e-06
+    },
+    "corr": [
+      [1, 0.309835109700236, 0.00432120380859516],
+      [0.309835109700236, 1, -0.00993497485190233],
+      [0.00432120380859516, -0.00993497485190233, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 0.0581496002719254,
+  "fit": {
+    "n_children": 559,
+    "n_obs": 2767,
+    "pma_range_days": [214, 1198],
+    "loglik": 2750.53222828391,
+    "aic": -5469.06445656781,
+    "bic": -5374.25615289122,
+    "spline_only_sd": 0.130489550688425,
+    "varexp_pct": 80.1417032660419,
+    "iterations": 9,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 77.7039544131173,
+      "hi": 82.312919677293,
+      "se_log_ratio": 0.0590752262794123,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 74,
+      "lo": 56.81825,
+      "hi": 89.18925,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

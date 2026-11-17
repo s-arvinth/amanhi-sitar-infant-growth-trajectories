@@ -1,0 +1,79 @@
+{
+  "id": "male-preterm-aga__length",
+  "stratum": {
+    "key": "male-preterm-aga",
+    "label": "Male, Preterm, AGA",
+    "filters": {
+      "sex": "male",
+      "ga": "preterm",
+      "sga": "aga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised_log_weeks",
+    "age_center": 4.28810837893457,
+    "age_scale": 0.480151463344945,
+    "df": 5,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.937606942867369, -0.349703063938198, 0.427639732012441, 0.966881414650627],
+    "boundary_knots": [-1.93718329264651, 1.81693232519595],
+    "xoffset": 2.70111297102751e-16,
+    "coef": [25.4738853847281, 29.9702063051651, 30.9374401368165, 53.274931323695, 34.2870603897476]
+  },
+  "fixed": {
+    "a": 36.1735346345354,
+    "b": -0.304754663670212,
+    "c": 0.0779816768221263
+  },
+  "random": {
+    "sd": {
+      "a": 4.73128062841517,
+      "b": 0.360386679491562,
+      "c": 0.131347465756321
+    },
+    "corr": [
+      [1, 0.755300392317641, -0.28445449376281],
+      [0.755300392317641, 1, -0.834976152478679],
+      [-0.28445449376281, -0.834976152478679, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 1.34750634701235,
+  "fit": {
+    "n_children": 149,
+    "n_obs": 776,
+    "pma_range_days": [208, 1134],
+    "loglik": -1632.53695543563,
+    "aic": 3295.07391087126,
+    "bic": 3364.886198674,
+    "spline_only_sd": 3.10776648003865,
+    "varexp_pct": 81.1996955308071,
+    "iterations": 4,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 78.2135633954313,
+      "hi": 83.7765370009965,
+      "se_log_ratio": 0.0752114985650327,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 26,
+      "lo": 73.15875,
+      "hi": 83.03125,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

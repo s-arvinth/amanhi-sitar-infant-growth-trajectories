@@ -1,0 +1,79 @@
+{
+  "id": "pakistan-male-sga__weight",
+  "stratum": {
+    "key": "pakistan-male-sga",
+    "label": "Pakistan, Male, SGA",
+    "filters": {
+      "site": "pakistan",
+      "sex": "male",
+      "sga": "sga"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 578.780327868853,
+    "age_scale": 256.855132151112,
+    "df": 5,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.918729269267712, -0.522396912006851, 0.222770211566123, 0.946913811276536],
+    "boundary_knots": [-1.49383944426353, 2.70245591870352],
+    "xoffset": 1.86533192030828e-16,
+    "coef": [24112307.5979964, 24133326.7127499, 16335939.4712269, 42869549.9867983, 12963270.4816368]
+  },
+  "fixed": {
+    "a": -24123738.0121806,
+    "b": -2.5032883977656,
+    "c": -2.16366113145923
+  },
+  "random": {
+    "sd": {
+      "a": 589.592165374938,
+      "b": 7.37099910745726e-07,
+      "c": 4.73574376765948e-06
+    },
+    "corr": [
+      [1, 0.00076028507967858, -0.00396894419962068],
+      [0.00076028507967858, 1, -5.92143104451938e-05],
+      [-0.00396894419962068, -5.92143104451938e-05, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 574.75712277648,
+  "fit": {
+    "n_children": 169,
+    "n_obs": 915,
+    "pma_range_days": [235, 1233],
+    "loglik": -7269.97694061565,
+    "aic": 14569.9538812313,
+    "bic": 14642.2377422104,
+    "spline_only_sd": 838.571929924993,
+    "varexp_pct": 53.0226967495705,
+    "iterations": 4,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 45.8523439007185,
+      "hi": 59.2435355532943,
+      "se_log_ratio": 0.0724745467714196,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 15,
+      "lo": 20.221,
+      "hi": 79.037,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

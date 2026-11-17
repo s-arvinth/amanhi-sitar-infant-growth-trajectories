@@ -1,0 +1,79 @@
+{
+  "id": "tanzania-female-preterm__length",
+  "stratum": {
+    "key": "tanzania-female-preterm",
+    "label": "Tanzania, Female, Preterm",
+    "filters": {
+      "site": "tanzania",
+      "sex": "female",
+      "ga": "preterm"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "weeks",
+    "age_center": 0,
+    "age_scale": 7,
+    "df": 6,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-45.040293040293, -25.040293040293, -14.040293040293, 18.8168498168498, 40.3882783882784],
+    "boundary_knots": [-60.680293040293, 83.8854212454212],
+    "xoffset": 81.8974358974359,
+    "coef": [-924990.827703794, -924662.40868669, -924652.903920016, -306608.426921852, -2467158.92699941, -109.973443210886]
+  },
+  "fixed": {
+    "a": 924716.182569173,
+    "b": -56.7414751126277,
+    "c": -1.10438395169889
+  },
+  "random": {
+    "sd": {
+      "a": 3.95908850443239e-05,
+      "b": 2.67568397287693e-06,
+      "c": 0.188578948616628
+    },
+    "corr": [
+      [1, -0.977521768318293, 0.999552023343433],
+      [-0.977521768318293, 1, -0.977959459630281],
+      [0.999552023343433, -0.977959459630281, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 2.2917475538559,
+  "fit": {
+    "n_children": 68,
+    "n_obs": 351,
+    "pma_range_days": [186, 1123],
+    "loglik": -860.909940977516,
+    "aic": 1753.81988195503,
+    "bic": 1815.59246153049,
+    "spline_only_sd": 3.74499268271797,
+    "varexp_pct": 62.5517432258287,
+    "iterations": 18,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 49.1512937222312,
+      "hi": 72.4206958626716,
+      "se_log_ratio": 0.156068632370161,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 11,
+      "lo": 52.0825,
+      "hi": 80.465,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

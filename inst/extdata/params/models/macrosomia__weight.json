@@ -1,0 +1,77 @@
+{
+  "id": "macrosomia__weight",
+  "stratum": {
+    "key": "macrosomia",
+    "label": "Macrosomia",
+    "filters": {
+      "bw": "macrosomia"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised",
+    "age_center": 609.138535031847,
+    "age_scale": 263.364039194937,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": -0.370736017454445,
+    "boundary_knots": [-1.49746539518987, 2.32036790913519],
+    "xoffset": -2.51393336217045e-17,
+    "coef": [8088.6230937347, 4134.90744791257]
+  },
+  "fixed": {
+    "a": 3191.28388926053,
+    "b": -0.857927192676912,
+    "c": 1.00853485211962
+  },
+  "random": {
+    "sd": {
+      "a": 1271.39660855045,
+      "b": 0.145182621397153,
+      "c": 0.0184120049938611
+    },
+    "corr": [
+      [1, 0.999686798840712, 0.806277604701546],
+      [0.999686798840712, 1, 0.794222421699849],
+      [0.806277604701546, 0.794222421699849, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 590.392736182275,
+  "fit": {
+    "n_children": 113,
+    "n_obs": 628,
+    "pma_range_days": [252, 1183],
+    "loglik": -5040.4496347075,
+    "aic": 10104.899269415,
+    "bic": 10158.2097514126,
+    "spline_only_sd": 1075.48852184245,
+    "varexp_pct": 69.8650516354381,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 62.7185976460005,
+      "hi": 75.6416053153807,
+      "se_log_ratio": 0.108576036958592,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 54,
+      "lo": 3.99225,
+      "hi": 78.397,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

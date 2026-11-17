@@ -1,0 +1,79 @@
+{
+  "id": "male-preterm-aga__weight",
+  "stratum": {
+    "key": "male-preterm-aga",
+    "label": "Male, Preterm, AGA",
+    "filters": {
+      "sex": "male",
+      "ga": "preterm",
+      "sga": "aga"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_days",
+    "age_center": 6.22060676158342,
+    "age_scale": 0.486040911913341,
+    "df": 2,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": -0.166081100126718,
+    "boundary_knots": [-1.94624492208445, 1.81355785869992],
+    "xoffset": 4.36377839340379e-16,
+    "coef": [514.772749824095, 283.069095600409]
+  },
+  "fixed": {
+    "a": 6092.13068337177,
+    "b": -0.46386599892625,
+    "c": 3.09875724036767
+  },
+  "random": {
+    "sd": {
+      "a": 1023.15038821209,
+      "b": 0.280014633265476,
+      "c": 0.192655765218268
+    },
+    "corr": [
+      [1, 0.771389212704456, 0.170863666059779],
+      [0.771389212704456, 1, -0.491196341573618],
+      [0.170863666059779, -0.491196341573618, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 491.420129087782,
+  "fit": {
+    "n_children": 149,
+    "n_obs": 777,
+    "pma_range_days": [208, 1134],
+    "loglik": -6132.83075285172,
+    "aic": 12289.6615057034,
+    "bic": 12345.5267899078,
+    "spline_only_sd": 1020.69194955836,
+    "varexp_pct": 76.8198359860989,
+    "iterations": 6,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 72.9047946474759,
+      "hi": 80.1691850377025,
+      "se_log_ratio": 0.0796223849084798,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 69,
+      "lo": 44.803,
+      "hi": 80.832,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

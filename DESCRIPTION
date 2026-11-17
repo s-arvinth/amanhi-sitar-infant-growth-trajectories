@@ -1,0 +1,18 @@
+Package: amanhisitar
+Title: SITAR Growth-Curve Models of Infant Length and Weight in the AMANHI-ACT Cohorts
+Version: 0.1.0
+Authors@R: person("Arvinth", "Shanmugam", role = c("aut", "cre"), email = "86960867+s-arvinth@users.noreply.github.com")
+Description: Fitted SITAR (SuperImposition by Translation And Rotation) growth-curve
+    models for length and weight from birth to 24 months in the AMANHI-ACT birth cohorts
+    of Bangladesh, Pakistan and Tanzania: 83 strata by two outcomes. The package carries
+    the best-fit parameters of every model, evaluates and compares mean and velocity
+    curves, simulates cohorts from the fitted models, fits the same candidate-model grid
+    to new data, quantifies uncertainty, and draws every figure in the style of the paper.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.2)
+Imports: splines, stats, utils, graphics, grDevices, parallel, tools, jsonlite, digest, ragg, systemfonts, sitar, nlme
+Suggests: testthat (>= 3.0.0), roxygen2
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1

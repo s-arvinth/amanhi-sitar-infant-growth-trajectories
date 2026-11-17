@@ -1,0 +1,79 @@
+{
+  "id": "pakistan-male-sga__length",
+  "stratum": {
+    "key": "pakistan-male-sga",
+    "label": "Pakistan, Male, SGA",
+    "filters": {
+      "site": "pakistan",
+      "sex": "male",
+      "sga": "sga"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "weeks",
+    "age_center": 0,
+    "age_scale": 7,
+    "df": 7,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-41.9252674638137, -30.6395531780994, -18.210981749528, 7.64616110761484, 32.2175896790434, 56.9318753933291],
+    "boundary_knots": [-54.6281246066709, 99.349018250472],
+    "xoffset": 82.4966960352423,
+    "coef": [3309449.3287931, 3309470.09276836, 3309475.68598228, 3309483.56266483, 2211570.21374317, 6145048.23775679, 1571912.76001858]
+  },
+  "fixed": {
+    "a": -3309404.68508506,
+    "b": -6.97122929525858e-07,
+    "c": -0.456946057718804
+  },
+  "random": {
+    "sd": {
+      "a": 2.57995075417142,
+      "b": 1.19158390736446e-11,
+      "c": 0.0583087947066273
+    },
+    "corr": [
+      [1, -0.877689142433168, 0.877974206020411],
+      [-0.877689142433168, 1, -0.999675314334087],
+      [0.877974206020411, -0.999675314334087, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.26771188700558,
+  "fit": {
+    "n_children": 169,
+    "n_obs": 908,
+    "pma_range_days": [235, 1233],
+    "loglik": -1807.3296673457,
+    "aic": 3648.6593346914,
+    "bic": 3730.45048912762,
+    "spline_only_sd": 2.65937036557754,
+    "varexp_pct": 77.2760682950968,
+    "iterations": 50,
+    "reached_max_iter": true
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 71.1852275768743,
+      "hi": 82.0794325720691,
+      "se_log_ratio": 0.121157937613664,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 6,
+      "lo": 75.3375,
+      "hi": 82.67375,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

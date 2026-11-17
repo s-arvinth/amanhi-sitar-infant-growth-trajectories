@@ -1,0 +1,78 @@
+{
+  "id": "bangladesh-preterm__weight",
+  "stratum": {
+    "key": "bangladesh-preterm",
+    "label": "Bangladesh, Preterm",
+    "filters": {
+      "site": "bangladesh",
+      "ga": "preterm"
+    }
+  },
+  "outcome": "weight",
+  "unit": "g",
+  "spec": {
+    "age_axis": "standardised_log_months",
+    "age_center": 2.89831013576432,
+    "age_scale": 0.443414979358402,
+    "df": 4,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-0.846375655282349, 0.00433164351564218, 0.925482057344807],
+    "boundary_knots": [-1.94276578419454, 1.62690689105822],
+    "xoffset": -4.5787090647575e-16,
+    "coef": [13760.9279817318, 12526.896236648, 25165.9581960453, 15405.2581862647]
+  },
+  "fixed": {
+    "a": -6530.10456952962,
+    "b": -0.225299674358362,
+    "c": -0.610315094591049
+  },
+  "random": {
+    "sd": {
+      "a": 995.173555040193,
+      "b": 0.0611247068448749,
+      "c": 0.0699050532956111
+    },
+    "corr": [
+      [1, 0.948049584110265, 0.977701496932699],
+      [0.948049584110265, 1, 0.896419515929767],
+      [0.977701496932699, 0.896419515929767, 1]
+    ],
+    "boundary": false
+  },
+  "residual_sd": 412.644253881791,
+  "fit": {
+    "n_children": 111,
+    "n_obs": 576,
+    "pma_range_days": [217, 1041],
+    "loglik": -4458.39406026141,
+    "aic": 8944.78812052283,
+    "bic": 9005.77362777257,
+    "spline_only_sd": 889.721623982666,
+    "varexp_pct": 78.4898562861204,
+    "iterations": 4,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 72.0974327779999,
+      "hi": 83.4177880870064,
+      "se_log_ratio": 0.132752079185403,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 12,
+      "lo": 26.0315,
+      "hi": 82.616,
+      "quality": "indicative",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}

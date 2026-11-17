@@ -1,0 +1,79 @@
+{
+  "id": "pakistan-female-term__length",
+  "stratum": {
+    "key": "pakistan-female-term",
+    "label": "Pakistan, Female, Term",
+    "filters": {
+      "site": "pakistan",
+      "sex": "female",
+      "ga": "term"
+    }
+  },
+  "outcome": "length",
+  "unit": "cm",
+  "spec": {
+    "age_axis": "standardised_log_days",
+    "age_center": 6.27991055066533,
+    "age_scale": 0.451568281831657,
+    "df": 8,
+    "outcome_scale": "raw",
+    "outlier_rule": "none",
+    "outlier_threshold_sd": null,
+    "random": "a+b+c",
+    "max_iter": 50,
+    "tolerance": 0.001
+  },
+  "spline": {
+    "knots": [-1.40502262570031, -0.861349031502139, -0.397706406474799, -0.196142214953753, 0.4124164186574, 0.942777784276225, 1.37926469052902],
+    "boundary_knots": [-1.72960132722431, 1.96577083570607],
+    "xoffset": -8.36176424119109e-16,
+    "coef": [-38.0191975553072, -26.0043387346303, -19.0345589371164, -13.0339050739734, -5.91913406318655, 13.8290314440085, -16.037370537258, 52.6941982191234]
+  },
+  "fixed": {
+    "a": 82.4492505466477,
+    "b": -0.232358430875621,
+    "c": -0.404143124190708
+  },
+  "random": {
+    "sd": {
+      "a": 2.12858487110202,
+      "b": 1.89749357937647e-08,
+      "c": 0.0848810681739322
+    },
+    "corr": [
+      [1, -0.738399675348966, 0.738460475772713],
+      [-0.738399675348966, 1, -0.999917651356261],
+      [0.738460475772713, -0.999917651356261, 1]
+    ],
+    "boundary": true
+  },
+  "residual_sd": 1.17796146319127,
+  "fit": {
+    "n_children": 487,
+    "n_obs": 2628,
+    "pma_range_days": [259, 1218],
+    "loglik": -5110.18031958194,
+    "aic": 10256.3606391639,
+    "bic": 10362.0922499968,
+    "spline_only_sd": 2.66128924627001,
+    "varexp_pct": 80.4080344944153,
+    "iterations": 15,
+    "reached_max_iter": false
+  },
+  "uncertainty": {
+    "analytic": {
+      "lo": 77.3157507311788,
+      "hi": 83.0787826467943,
+      "se_log_ratio": 0.0747710509344792,
+      "method": "cluster-robust delta method on the log variance ratio"
+    },
+    "bootstrap": {
+      "B": 100,
+      "success": 27,
+      "lo": 78.4165,
+      "hi": 83.2625,
+      "quality": "full",
+      "environment": "R 4.5.3, nlme 3.1-169 (server)"
+    }
+  }
+}
